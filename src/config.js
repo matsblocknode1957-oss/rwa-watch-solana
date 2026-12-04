@@ -14,7 +14,7 @@ export const ASSETS = [
     mint: 'Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh',
     pythFeedId: 'b1073854ed24cbc755dc527418f52b7d271f6cc967bbf8d8129112b18860a593',
     pythAccount: '5VETJ8h3p4JrESYrzhjTDAWPEjDjfcnduqe9CjxgqBNd', // last updated 2026-09-28
-    kaminoNames: ['NVDAx', 'xNVDA', 'NVDA'],
+    kaminoNames: ['Checked NVDAx/USD', 'MostRecent NVDAx/USD', 'Chainlink NVDAx/USD Open'],
   },
   {
     symbol: 'SPYx',
@@ -22,7 +22,7 @@ export const ASSETS = [
     mint: 'XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W',
     pythFeedId: '19e09bb805456ada3979a7d1cbb4b6d63babc3a0f8e8a9509f68afa5c4c11cd5',
     pythAccount: 'CRDaGwcVnKdRNRtx6fjHtvrBgKM5U55AhbqBWhtPMDA', // last updated 2026-09-28
-    kaminoNames: ['SPYx', 'xSPY', 'SPY'],
+    kaminoNames: ['Checked SPYx/USD', 'MostRecent SPYx/USD', 'Chainlink SPYx/USD Open'],
   },
   {
     symbol: 'TSLAx',
@@ -30,7 +30,7 @@ export const ASSETS = [
     mint: 'XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB',
     pythFeedId: '16dad506d7db8da01c87581c87ca897a012a153557d4d578c3b9c9e1bc0632f1',
     pythAccount: '56Yc37akq4d6KjzueTGzstbuHg1txCDU9b63QsS3PSyu', // last updated 2026-11-10
-    kaminoNames: ['TSLAx', 'xTSLA', 'TSLA'],
+    kaminoNames: ['Checked TSLAx/USD', 'MostRecent TSLAx/USD', 'Chainlink TSLAx/USD Open'],
   },
   {
     symbol: 'QQQx',
@@ -38,7 +38,7 @@ export const ASSETS = [
     mint: 'Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ',
     pythFeedId: null, // resolved from Hermes metadata at startup
     pythAccount: null, // no on-chain PriceUpdateV2 accounts exist for QQQ on Solana mainnet
-    kaminoNames: ['QQQx', 'xQQQ', 'QQQ'],
+    kaminoNames: ['Checked QQQx/USD', 'MostRecent QQQx/USD', 'Chainlink QQQx/USD Open'],
   },
 ];
 

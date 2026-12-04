@@ -63,10 +63,9 @@ function decodeAccount(data) {
 // no rate-limit issues). The address is pre-discovered per feed via getProgramAccounts
 // + memcmp and hardcoded in config.js.
 //
-// Note: Pyth stopped publishing free equity feed updates to on-chain Solana accounts
-// after ~September 2026. All stored prices are stale (67–24 days old). The live feed
-// requires a Pyth Pro API key (Hermes returns 401). We read and report whatever is
-// available, including the real age, so the caller can display it honestly.
+// All discovered on-chain PriceUpdateV2 accounts were last updated between June 2025
+// and November 2026 as of 2026-12-04. We read and report whatever is available,
+// including the real age, so the caller can display it honestly.
 export async function fetchPythPrice(rpcUrl, accountPubkey) {
   if (!accountPubkey) {
     throw new Error('No on-chain Pyth account known for this feed (not published on Solana mainnet)');

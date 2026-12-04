@@ -96,6 +96,32 @@ const rows = await Promise.all(ASSETS.map(a => collectAsset(a, marketOpen)));
 console.log(formatTable(rows));
 console.log(`\nObserved at: ${rows[0]?.observed_at ?? new Date().toISOString()}`);
 
+// ── Sanity check: warn if two live sources diverge >5% while market is open ──────
+if (marketOpen) {
+  const PYTH_STALE_MIN = 480; // treat Pyth as stale if >8h old
+  for (const row of rows) {
+    const sources = [];
+    if (row.token_price  != null) sources.push({ name: 'token',  price: row.token_price });
+    if (row.kamino_price != null) sources.push({ name: 'kamino', price: row.kamino_price });
+    // only include Pyth if its age is fresh enough to be meaningful
+    if (row.pyth_price != null && (row.pyth_age_min == null || row.pyth_age_min < PYTH_STALE_MIN)) {
+      sources.push({ name: 'pyth', price: row.pyth_price });
+    }
+    for (let i = 0; i < sources.length; i++) {
+      for (let j = i + 1; j < sources.length; j++) {
+        const a = sources[i], b = sources[j];
+        const pct = Math.abs((a.price - b.price) / b.price * 100);
+        if (pct > 5) {
+          console.warn(
+            `\n⚠  ${row.symbol} SANITY: ${a.name} ($${a.price.toFixed(2)}) vs ${b.name}` +
+            ` ($${b.price.toFixed(2)}) differ by ${pct.toFixed(1)}% while market is OPEN`
+          );
+        }
+      }
+    }
+  }
+}
+
 // ── Save JSON ─────────────────────────────────────────────────────────────────
 mkdirSync('output', { recursive: true });
 writeFileSync(

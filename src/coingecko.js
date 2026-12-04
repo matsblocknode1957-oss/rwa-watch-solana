@@ -14,21 +14,41 @@ export async function fetchTokenPrice(mint, apiKey) {
   }
 
   const json = await res.json();
+  // CoinGecko pool lists contain pools where the token is EITHER base or quote.
+  // base_token_price_usd is always the BASE token's price, not necessarily our mint.
+  // We must check which side the queried mint is on and pick the matching price field.
+  const mintId = `solana_${mint}`;
+
   const pools = (json.data ?? [])
-    .map(p => ({
-      address: p.id ?? '',
-      reserve_usd: parseFloat(p.attributes?.reserve_in_usd ?? 0),
-      base_price: parseFloat(p.attributes?.base_token_price_usd ?? 0),
-      dex: p.relationships?.dex?.data?.id ?? '',
-    }))
-    .filter(p => p.reserve_usd >= MIN_POOL_LIQUIDITY_USD && p.base_price > 0);
+    .map(p => {
+      const a    = p.attributes ?? {};
+      const rels = p.relationships ?? {};
+      const baseId  = rels.base_token?.data?.id  ?? '';
+      const quoteId = rels.quote_token?.data?.id ?? '';
+      const isBase  = baseId  === mintId;
+      const isQuote = quoteId === mintId;
+      if (!isBase && !isQuote) return null; // unexpected; skip
+
+      const price = isBase
+        ? parseFloat(a.base_token_price_usd  ?? 0)
+        : parseFloat(a.quote_token_price_usd ?? 0);
+
+      return {
+        address:     p.id ?? '',
+        dex:         rels.dex?.data?.id ?? '',
+        reserve_usd: parseFloat(a.reserve_in_usd ?? 0),
+        price,
+        side:        isBase ? 'base' : 'quote',
+      };
+    })
+    .filter(p => p !== null && p.reserve_usd >= MIN_POOL_LIQUIDITY_USD && p.price > 0);
 
   if (!pools.length) {
     throw new Error(`No pools ≥$${MIN_POOL_LIQUIDITY_USD.toLocaleString()} liquidity`);
   }
 
   const totalLiq = pools.reduce((s, p) => s + p.reserve_usd, 0);
-  const price = pools.reduce((s, p) => s + p.base_price * (p.reserve_usd / totalLiq), 0);
+  const price    = pools.reduce((s, p) => s + p.price * (p.reserve_usd / totalLiq), 0);
 
   return { price, poolCount: pools.length, totalLiquidityUsd: totalLiq };
 }
