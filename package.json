@@ -1,0 +1,17 @@
+{
+  "name": "rwa-watch-solana",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/collect.js"
+  },
+  "dependencies": {
+    "@kamino-finance/scope-sdk": "8.0.7",
+    "@pythnetwork/pyth-solana-receiver": "^0.17.0",
+    "@solana/web3.js": "^1.95.0",
+    "dotenv": "^16.4.0"
+  }
+}
