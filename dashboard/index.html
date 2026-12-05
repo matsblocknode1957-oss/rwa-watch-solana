@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RWA Watch Solana</title>
+  <style>
+    body { font-family: monospace; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #111; }
+    h1 { font-size: 1.1rem; margin-bottom: 0.25rem; }
+    p.sub { color: #666; font-size: 0.85rem; margin-top: 0; }
+    #status { color: #888; font-size: 0.8rem; margin-top: 1.5rem; }
+    .asset { margin: 0.75rem 0; padding: 0.5rem 0.75rem; border: 1px solid #ddd; border-radius: 3px; }
+    .asset strong { display: inline-block; width: 5rem; }
+    .verdict { font-weight: bold; display: inline-block; width: 12rem; }
+    .OK           { color: #2a7f2a; }
+    .CAUTION      { color: #b87800; }
+    .DO_NOT_TRUST { color: #c00; }
+  </style>
+</head>
+<body>
+  <h1>RWA Watch Solana</h1>
+  <p class="sub">Dashboard coming soon — live verdicts below.</p>
+  <p id="status">Loading…</p>
+  <div id="assets"></div>
+  <script>
+    fetch('/api/data')
+      .then(r => r.json())
+      .then(data => {
+        document.getElementById('status').textContent =
+          'Fetched ' + new Date().toUTCString();
+        const container = document.getElementById('assets');
+        const latest = data.latest || {};
+        const entries = Object.entries(latest);
+        if (!entries.length) {
+          container.textContent = 'No data available.';
+          return;
+        }
+        for (const [sym, row] of entries) {
+          const cls = (row.verdict || 'unknown').replace(/\s/g, '_');
+          const gap = row.gap_pct != null ? (row.gap_pct >= 0 ? '+' : '') + row.gap_pct.toFixed(2) + '%' : '—';
+          const div = document.createElement('div');
+          div.className = 'asset';
+          div.innerHTML =
+            `<strong>${sym}</strong>` +
+            `<span class="verdict ${cls}">${row.verdict ?? '—'}</span>` +
+            ` gap&nbsp;${gap}` +
+            `&ensp;oracle&nbsp;${row.oracle_price ?? '—'}` +
+            `&ensp;token&nbsp;${row.token_price ?? '—'}` +
+            `&ensp;market&nbsp;${row.market_open ? 'open' : 'closed'}`;
+          container.appendChild(div);
+        }
+      })
+      .catch(err => {
+        document.getElementById('status').textContent = 'Error: ' + err.message;
+      });
+  </script>
+</body>
+</html>
