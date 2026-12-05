@@ -6,7 +6,8 @@
     "node": "22.x"
   },
   "scripts": {
-    "start": "node src/collect.js"
+    "start": "node src/collect.js",
+    "test": "node --test tests/verdicts.test.js"
   },
   "dependencies": {
     "@kamino-finance/scope-sdk": "8.0.7",

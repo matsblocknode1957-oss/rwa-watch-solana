@@ -6,6 +6,7 @@ import { fetchTokenPrice } from './coingecko.js';
 import { fetchPythPrice } from './pyth.js';
 import { fetchScopePrice } from './kamino.js';
 import { isMarketOpen } from './market-hours.js';
+import { gapVerdict, checkFrozen } from './verdicts.js';
 
 const COINGECKO_API_KEY = process.env.COINGECKO_API_KEY;
 const SOLANA_RPC_URL    = process.env.SOLANA_RPC_URL;
@@ -16,6 +17,10 @@ if (!COINGECKO_API_KEY) throw new Error('COINGECKO_API_KEY is not set');
 if (!SOLANA_RPC_URL)    throw new Error('SOLANA_RPC_URL is not set');
 if (!SUPABASE_URL)      throw new Error('SUPABASE_URL is not set');
 if (!SUPABASE_KEY)      throw new Error('SUPABASE_SERVICE_ROLE_KEY is not set');
+
+const supabase = createClient(SUPABASE_URL, SUPABASE_KEY, {
+  auth: { persistSession: false },
+});
 
 // ── Fetch all three sources for one asset ─────────────────────────────────────
 async function collectAsset(asset, marketOpen) {
@@ -54,13 +59,30 @@ async function collectAsset(asset, marketOpen) {
   };
 }
 
+// ── Fetch recent rows for frozen-oracle check ─────────────────────────────────
+async function fetchRecentRows(symbol) {
+  const { data, error } = await supabase
+    .from('rwa_snapshots')
+    .select('kamino_price, token_price, observed_at')
+    .eq('symbol', symbol)
+    .order('observed_at', { ascending: false })
+    .limit(20);
+  if (error) {
+    console.warn(`  history fetch failed for ${symbol}: ${error.message}`);
+    return [];
+  }
+  return data ?? [];
+}
+
 // ── Format table (Kamino headline; Pyth as reference-only side column) ────────
 function formatTable(rows) {
   const fmt = {
-    price: v => v != null ? `$${v.toFixed(2)}` : 'error',
-    age:   v => v != null ? `${v.toFixed(1)}m`  : 'error',
-    pct:   v => v != null ? `${v >= 0 ? '+' : ''}${v.toFixed(2)}%` : 'n/a',
-    bool:  v => v ? 'YES' : 'NO',
+    price:   v => v != null ? `$${v.toFixed(2)}` : 'error',
+    age:     v => v != null ? `${v.toFixed(1)}m`  : 'error',
+    pct:     v => v != null ? `${v >= 0 ? '+' : ''}${v.toFixed(2)}%` : 'n/a',
+    bool:    v => v ? 'YES' : 'NO',
+    verdict: v => v ?? 'n/a',
+    frozen:  v => v ? 'FROZEN' : '-',
   };
 
   const cols = [
@@ -68,6 +90,8 @@ function formatTable(rows) {
     { h: 'Token $',       w: 10, fn: r => fmt.price(r.token_price) },
     { h: 'Kamino $',      w: 10, fn: r => fmt.price(r.kamino_price) },
     { h: 'Gap/Kamino',    w: 11, fn: r => fmt.pct(r.gap_vs_kamino_pct) },
+    { h: 'Verdict',       w: 13, fn: r => fmt.verdict(r.verdict) },
+    { h: 'Frozen?',       w: 7,  fn: r => fmt.frozen(r.oracle_frozen) },
     { h: 'KmAge',         w: 7,  fn: r => fmt.age(r.kamino_age_min) },
     { h: 'Pyth (stale)',  w: 13, fn: r => fmt.price(r.pyth_price) },
     { h: 'PyAge',         w: 10, fn: r => fmt.age(r.pyth_age_min) },
@@ -100,6 +124,15 @@ console.log(`NYSE market open: ${marketOpen ? 'YES' : 'NO'}\n`);
 console.log('Fetching all sources…\n');
 
 const rows = await Promise.all(ASSETS.map(a => collectAsset(a, marketOpen)));
+
+// ── Verdicts ──────────────────────────────────────────────────────────────────
+const history = await Promise.all(rows.map(r => fetchRecentRows(r.symbol)));
+for (let i = 0; i < rows.length; i++) {
+  rows[i].verdict = gapVerdict(rows[i].gap_vs_kamino_pct, marketOpen);
+  const { oracle_frozen, frozen_since } = checkFrozen(history[i]);
+  rows[i].oracle_frozen = oracle_frozen;
+  rows[i].frozen_since  = frozen_since;
+}
 
 console.log(formatTable(rows));
 console.log(`\nObserved at: ${rows[0]?.observed_at ?? new Date().toISOString()}`);
@@ -138,21 +171,20 @@ writeFileSync(
 console.log('\nSaved → output/latest.json');
 
 // ── Insert into Supabase ──────────────────────────────────────────────────────
-const supabase = createClient(SUPABASE_URL, SUPABASE_KEY, {
-  auth: { persistSession: false },
-});
-
 const dbRows = rows.map(r => ({
-  symbol:           r.symbol,
-  token_price:      r.token_price,
-  pyth_price:       r.pyth_price,
-  pyth_age_min:     r.pyth_age_min,
-  kamino_price:     r.kamino_price,
-  kamino_age_min:   r.kamino_age_min,
-  gap_vs_pyth_pct:  r.gap_vs_pyth_pct,
+  symbol:            r.symbol,
+  token_price:       r.token_price,
+  pyth_price:        r.pyth_price,
+  pyth_age_min:      r.pyth_age_min,
+  kamino_price:      r.kamino_price,
+  kamino_age_min:    r.kamino_age_min,
+  gap_vs_pyth_pct:   r.gap_vs_pyth_pct,
   gap_vs_kamino_pct: r.gap_vs_kamino_pct,
-  market_open:      r.market_open,
-  observed_at:      r.observed_at,
+  market_open:       r.market_open,
+  observed_at:       r.observed_at,
+  verdict:           r.verdict,
+  oracle_frozen:     r.oracle_frozen,
+  frozen_since:      r.frozen_since,
 }));
 
 const { error: insertError } = await supabase
