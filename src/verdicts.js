@@ -14,7 +14,9 @@ export function gapVerdict(gapPct, marketOpen) {
   return 'OK';
 }
 
-// recentRows: most-recent first, each { kamino_price, token_price, observed_at }.
+// rows: most-recent first, each { kamino_price, token_price, observed_at }.
+// Pass the full available history so frozen_since anchors to the true first
+// occurrence of the stuck price, not just the edge of a short recent window.
 // Returns { oracle_frozen, frozen_since }.
 // Frozen = Kamino price bit-identical for >= 8 consecutive readings while token
 // range exceeds 0.5 % over the same window.  Timestamp freshness is not used —

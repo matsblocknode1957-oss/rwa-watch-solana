@@ -118,3 +118,24 @@ test('checkFrozen: exactly 8 same kamino, token moves exactly 0.5 % → not froz
   const rows = makeRows(8, 100, [100.5, 100.4, 100.3, 100.2, 100.2, 100.1, 100.05, 100]);
   assert.deepEqual(checkFrozen(rows), { oracle_frozen: false, frozen_since: null });
 });
+
+test('checkFrozen: frozen_since anchors to true freeze start, not edge of window', () => {
+  // 10-row frozen streak followed by 2 older rows at a different price.
+  // frozen_since must be frozenPart[9] (the actual first stuck reading),
+  // not frozenPart[7] (what an 8-row-only window would give).
+  const frozenPart = makeRows(10, 100, [101, 100.9, 100.8, 100.7, 100.6, 100.5, 100.4, 100.3, 100.2, 100.1]);
+  const preFreeze  = makeRows(2, 99, [99.5, 99.4], '2026-12-05T07:30:00Z');
+  const rows = [...frozenPart, ...preFreeze];
+  const result = checkFrozen(rows);
+  assert.equal(result.oracle_frozen, true);
+  assert.equal(result.frozen_since, frozenPart[9].observed_at);
+});
+
+test('checkFrozen: frozen_since is oldest row when entire history shares the stuck price', () => {
+  // All 12 rows have the same kamino_price — freeze predates all available data.
+  // Token drifts 1 % so oracle_frozen fires; frozen_since must be rows[11] (oldest).
+  const rows = makeRows(12, 100, [101, 100.9, 100.8, 100.7, 100.6, 100.5, 100.4, 100.3, 100.2, 100.1, 100.05, 100]);
+  const result = checkFrozen(rows);
+  assert.equal(result.oracle_frozen, true);
+  assert.equal(result.frozen_since, rows[11].observed_at);
+});

@@ -59,14 +59,14 @@ async function collectAsset(asset, marketOpen) {
   };
 }
 
-// ── Fetch recent rows for frozen-oracle check ─────────────────────────────────
+// ── Fetch full price history for frozen-oracle check ──────────────────────────
 async function fetchRecentRows(symbol) {
   const { data, error } = await supabase
     .from('rwa_snapshots')
     .select('kamino_price, token_price, observed_at')
     .eq('symbol', symbol)
     .order('observed_at', { ascending: false })
-    .limit(20);
+    .limit(10000);
   if (error) {
     console.warn(`  history fetch failed for ${symbol}: ${error.message}`);
     return [];

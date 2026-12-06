@@ -22,9 +22,9 @@ test('buildEpisodes: all OK rows returns []', () => {
   ]), []);
 });
 
-test('buildEpisodes: single DO_NOT_TRUST row creates open episode', () => {
+test('buildEpisodes: single DO_NOT_TRUST row is ignored (single-reading blip)', () => {
   const result = buildEpisodes([row('NVDAx', 'DO_NOT_TRUST', false, 2.5, '2026-12-05T10:00:00Z')]);
-  assert.deepEqual(result, [{ symbol: 'NVDAx', start: '2026-12-05T10:00:00Z', end: 'open', peak_gap: 2.5 }]);
+  assert.deepEqual(result, []);
 });
 
 test('buildEpisodes: DO_NOT_TRUST span followed by OK closes episode', () => {
@@ -62,7 +62,9 @@ test('buildEpisodes: episode still open at end of data', () => {
   assert.equal(result[0].peak_gap, 2.8);
 });
 
-test('buildEpisodes: two separate episodes', () => {
+test('buildEpisodes: single-row blip in middle is ignored, multi-row episode is kept', () => {
+  // First "episode" is a 1-row blip → filtered out.
+  // Second episode spans 2 rows → kept.
   const rows = [
     row('SPYx', 'DO_NOT_TRUST', false, 2.0, '2026-12-05T08:00:00Z'),
     row('SPYx', 'OK',           false, 0.1, '2026-12-05T08:15:00Z'),
@@ -71,15 +73,18 @@ test('buildEpisodes: two separate episodes', () => {
     row('SPYx', 'OK',           false, 0.2, '2026-12-05T09:00:00Z'),
   ];
   const result = buildEpisodes(rows);
-  assert.equal(result.length, 2);
-  assert.equal(result[0].peak_gap, 2.0);
-  assert.equal(result[1].peak_gap, 3.5);
-  assert.equal(result[1].start, '2026-12-05T08:30:00Z');
-  assert.equal(result[1].end,   '2026-12-05T08:45:00Z');
+  assert.equal(result.length, 1);
+  assert.equal(result[0].peak_gap, 3.5);
+  assert.equal(result[0].start, '2026-12-05T08:30:00Z');
+  assert.equal(result[0].end,   '2026-12-05T08:45:00Z');
 });
 
 test('buildEpisodes: null gap treated as 0', () => {
-  const result = buildEpisodes([row('NVDAx', 'DO_NOT_TRUST', false, null, '2026-12-05T10:00:00Z')]);
+  const result = buildEpisodes([
+    row('NVDAx', 'DO_NOT_TRUST', false, null, '2026-12-05T10:00:00Z'),
+    row('NVDAx', 'DO_NOT_TRUST', false, null, '2026-12-05T10:15:00Z'),
+  ]);
+  assert.equal(result.length, 1);
   assert.equal(result[0].peak_gap, 0);
 });
 
@@ -93,6 +98,26 @@ test('buildEpisodes: oracle_frozen + DO_NOT_TRUST picks max gap', () => {
   const result = buildEpisodes(rows);
   assert.equal(result.length, 1);
   assert.equal(result[0].peak_gap, 4.5);
+});
+
+test('buildEpisodes: single blip at end of data is not an open episode', () => {
+  const rows = [
+    row('NVDAx', 'OK',           false, 0.5, '2026-12-05T10:00:00Z'),
+    row('NVDAx', 'DO_NOT_TRUST', false, 2.1, '2026-12-05T10:15:00Z'),
+  ];
+  assert.deepEqual(buildEpisodes(rows), []);
+});
+
+test('buildEpisodes: two consecutive bad rows create an open episode', () => {
+  const rows = [
+    row('NVDAx', 'OK',           false, 0.5, '2026-12-05T10:00:00Z'),
+    row('NVDAx', 'DO_NOT_TRUST', false, 2.1, '2026-12-05T10:15:00Z'),
+    row('NVDAx', 'DO_NOT_TRUST', false, 2.4, '2026-12-05T10:30:00Z'),
+  ];
+  const result = buildEpisodes(rows);
+  assert.equal(result.length, 1);
+  assert.equal(result[0].end, 'open');
+  assert.equal(result[0].peak_gap, 2.4);
 });
 
 // ── buildReason ───────────────────────────────────────────────────────────────
