@@ -34,6 +34,12 @@ RWA Watch (built for the CMC hackathon) compares tokenised stocks to Chainlink o
 - We check whether the token is the base or the quote in each pool and use the matching price.
 - Code: `src/coingecko.js`
 
+## How Solana is used
+
+- All prices come from Solana mainnet. Token prices are from Solana DEX pools (via CoinGecko on-chain data, network `solana`).
+- The oracle price is read straight from Kamino's Scope price account on Solana using `@kamino-finance/scope-sdk` and a Solana RPC (Helius).
+- Assets are Solana xStocks, identified by their SPL token mint addresses (see `src/config.js`).
+
 ## How it works
 
 1. **Collector** (Railway cron, every 15 minutes): CoinGecko token price + Kamino Scope oracle price (Solana RPC) + NYSE calendar (open/closed, holidays, early closes).
@@ -57,10 +63,29 @@ RWA Watch (built for the CMC hackathon) compares tokenised stocks to Chainlink o
 }
 ```
 
+## Screenshots
+
+![Asset cards](docs/screenshots/01-cards.png)
+![NVDAx price vs Kamino oracle](docs/screenshots/02-nvdax-chart.png)
+![Episodes](docs/screenshots/03-episodes.png)
+
+## Run it yourself
+
+Needs Node 22, a CoinGecko API key, a Solana RPC URL and a Supabase project.
+
+1. `git clone https://github.com/matsblocknode1957-oss/rwa-watch-solana && cd rwa-watch-solana`
+2. `npm install`
+3. Copy `.env.example` to `.env` and fill in your own keys.
+4. In the Supabase SQL Editor, run `sql/001_snapshots.sql`, `sql/002_verdicts.sql` and `sql/003_public_read.sql` in that order.
+5. `node src/collect.js` collects one reading. Run it every 15 minutes with cron (we use Railway).
+6. Dashboard + API: `npx netlify dev`, then open http://localhost:8888 and http://localhost:8888/api/check?asset=NVDA
+7. Tests: `npm test`
+
 ## Notes
 
 - Pyth on-chain accounts are read for reference only and are not used in verdicts.
 - Data and verdicts are informational. Not financial advice.
+- Price data provided by [CoinGecko](https://www.coingecko.com/en/api).
 
 ## Licence
 
