@@ -3,56 +3,153 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RWA Watch Solana</title>
-  <style>
-    body { font-family: monospace; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #111; }
-    h1 { font-size: 1.1rem; margin-bottom: 0.25rem; }
-    p.sub { color: #666; font-size: 0.85rem; margin-top: 0; }
-    #status { color: #888; font-size: 0.8rem; margin-top: 1.5rem; }
-    .asset { margin: 0.75rem 0; padding: 0.5rem 0.75rem; border: 1px solid #ddd; border-radius: 3px; }
-    .asset strong { display: inline-block; width: 5rem; }
-    .verdict { font-weight: bold; display: inline-block; width: 12rem; }
-    .OK           { color: #2a7f2a; }
-    .CAUTION      { color: #b87800; }
-    .DO_NOT_TRUST { color: #c00; }
-  </style>
+  <meta name="description" content="Tokenised stocks on Solana vs the oracle price Kamino lends against. Live gap monitoring for NVDAx, SPYx, TSLAx, QQQx.">
+  <title>RWA Watch · Solana</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>RWA Watch Solana</h1>
-  <p class="sub">Dashboard coming soon — live verdicts below.</p>
-  <p id="status">Loading…</p>
-  <div id="assets"></div>
-  <script>
-    fetch('/api/data')
-      .then(r => r.json())
-      .then(data => {
-        document.getElementById('status').textContent =
-          'Fetched ' + new Date().toUTCString();
-        const container = document.getElementById('assets');
-        const latest = data.latest || {};
-        const entries = Object.entries(latest);
-        if (!entries.length) {
-          container.textContent = 'No data available.';
-          return;
-        }
-        for (const [sym, row] of entries) {
-          const cls = (row.verdict || 'unknown').replace(/\s/g, '_');
-          const gap = row.gap_pct != null ? (row.gap_pct >= 0 ? '+' : '') + row.gap_pct.toFixed(2) + '%' : '—';
-          const div = document.createElement('div');
-          div.className = 'asset';
-          div.innerHTML =
-            `<strong>${sym}</strong>` +
-            `<span class="verdict ${cls}">${row.verdict ?? '—'}</span>` +
-            ` gap&nbsp;${gap}` +
-            `&ensp;oracle&nbsp;${row.oracle_price ?? '—'}` +
-            `&ensp;token&nbsp;${row.token_price ?? '—'}` +
-            `&ensp;market&nbsp;${row.market_open ? 'open' : 'closed'}`;
-          container.appendChild(div);
-        }
-      })
-      .catch(err => {
-        document.getElementById('status').textContent = 'Error: ' + err.message;
-      });
-  </script>
+<div class="page">
+
+  <!-- 1 · Header ─────────────────────────────────────────────────────────── -->
+  <header class="site-header">
+    <div>
+      <h1>RWA Watch · Solana</h1>
+      <p class="subtitle">Tokenised stocks on Solana vs the oracle price Kamino lends against.</p>
+    </div>
+    <div class="header-meta">
+      <span id="last-updated" class="last-updated"></span>
+      <span id="market-status" class="market-badge closed">US Market Closed</span>
+    </div>
+  </header>
+
+  <!-- Error banner (hidden by default) ──────────────────────────────────── -->
+  <div id="error-banner" class="error-box" hidden></div>
+
+  <!-- 2 · Headline finding ────────────────────────────────────────────────── -->
+  <section>
+    <div id="headline" class="headline-box">
+      <span class="spinner"></span>Loading data…
+    </div>
+  </section>
+
+  <!-- 3 · Asset cards ─────────────────────────────────────────────────────── -->
+  <section>
+    <div id="cards" class="cards-grid">
+      <div class="card"><div class="skeleton card-skel"></div></div>
+      <div class="card"><div class="skeleton card-skel"></div></div>
+      <div class="card"><div class="skeleton card-skel"></div></div>
+      <div class="card"><div class="skeleton card-skel"></div></div>
+    </div>
+  </section>
+
+  <!-- 4 · Chart ───────────────────────────────────────────────────────────── -->
+  <section>
+    <div class="chart-top">
+      <div id="chart-tabs" class="tabs">
+        <button class="tab active" data-asset="NVDAx">NVDAx</button>
+        <button class="tab"        data-asset="SPYx">SPYx</button>
+        <button class="tab"        data-asset="TSLAx">TSLAx</button>
+        <button class="tab"        data-asset="QQQx">QQQx</button>
+      </div>
+      <div class="chart-toggle">
+        <button id="toggle-price" class="toggle-btn active">Price</button>
+        <button id="toggle-gap"   class="toggle-btn">Gap %</button>
+      </div>
+    </div>
+    <div class="chart-wrap">
+      <canvas id="main-chart"></canvas>
+      <div id="chart-no-data" class="chart-no-data" hidden>No chart data available.</div>
+    </div>
+    <p style="margin-top:.5rem;font-size:.72rem;color:var(--muted)">
+      Shaded regions = US market closed. 7-day window.
+    </p>
+  </section>
+
+  <!-- 5 · Episodes ────────────────────────────────────────────────────────── -->
+  <section>
+    <h2>Episodes</h2>
+    <div id="episodes">
+      <div style="color:var(--muted);font-size:.85rem;padding:.5rem 0">
+        <span class="spinner"></span>Loading…
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · How it works ────────────────────────────────────────────────────── -->
+  <section>
+    <h2>How it works</h2>
+    <div class="how-grid">
+      <div class="how-card">
+        <h3>Token price</h3>
+        <p>Liquidity-weighted average across CoinGecko on-chain pools with at least $50k liquidity.
+           Reflects what you would actually receive on Solana DEXes.</p>
+      </div>
+      <div class="how-card">
+        <h3>Oracle price</h3>
+        <p>Kamino Scope "Checked" price — fed by Chainlink Data Streams, the same value Kamino uses
+           when deciding how much to lend against xStock collateral.
+           Pyth is collected for reference only and is not used by Kamino.</p>
+      </div>
+      <div class="how-card">
+        <h3>Alert thresholds</h3>
+        <ul>
+          <li><strong>Market open:</strong> CAUTION ≥ 1%, DO NOT TRUST ≥ 2%</li>
+          <li><strong>Market closed:</strong> CAUTION ≥ 1.5%, DO NOT TRUST ≥ 3%</li>
+        </ul>
+      </div>
+      <div class="how-card">
+        <h3>Frozen oracle</h3>
+        <p>Marked as FROZEN when the Kamino value is bit-identical for 2+ hours while tokens have
+           moved more than 0.5% over the same window — even if the oracle's timestamp appears fresh.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · API ─────────────────────────────────────────────────────────────── -->
+  <section>
+    <h2>API</h2>
+    <p class="api-desc">
+      Returns the current verdict for a single asset.
+      Valid values for <code>asset</code>: NVDAx, SPYx, TSLAx, QQQx
+      (also accepted without the x suffix, e.g. <code>NVDA</code>).
+    </p>
+    <pre class="api-code">GET /api/check?asset=NVDA
+
+{
+  "asset": "NVDAx",
+  "token_price": 133.87,
+  "oracle": "Kamino Scope (Chainlink Data Streams)",
+  "oracle_price": 139.13,
+  "gap_pct": -3.80,
+  "verdict": "DO_NOT_TRUST",
+  "oracle_frozen": true,
+  "frozen_since": "2026-12-05T21:17:00.000Z",
+  "market_open": false,
+  "observed_at": "2026-12-06T02:34:00.000Z",
+  "reason": "Kamino Scope oracle price has been frozen since Fri 05 Dec, 21:17 UTC; the token price has continued to move.",
+  "note": "Pyth is not used on this endpoint. Oracle coverage is provided by Kamino Scope (Chainlink Data Streams)."
+}</pre>
+    <p>
+      <a href="/api/data" class="api-link">GET /api/data</a>
+      — full payload: latest readings, 7-day series, and episodes for all four assets.
+    </p>
+  </section>
+
+  <!-- Footer ──────────────────────────────────────────────────────────────── -->
+  <footer>
+    <span>GitHub: repo link coming soon</span>
+    <span>Sister project: <a href="https://rwa-watch.netlify.app" target="_blank" rel="noopener">RWA Watch (Arbitrum, Chainlink)</a></span>
+    <span>Built for Long Tail (CoinGecko × Superteam)</span>
+    <span>Not financial advice</span>
+  </footer>
+
+</div>
+
+<!-- Chart.js 4.4.0 + date-fns adapter, both pinned from cdnjs -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"
+        crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-adapter-date-fns/3.0.0/chartjs-adapter-date-fns.bundle.min.js"
+        crossorigin="anonymous"></script>
+<script src="app.js"></script>
 </body>
 </html>
