@@ -101,7 +101,7 @@ const closedPeriodsPlugin = {
     ctx.restore();
   },
 };
-Chart.register(closedPeriodsPlugin);
+if (typeof Chart !== 'undefined') Chart.register(closedPeriodsPlugin);
 
 function getClosedRanges(pts) {
   const ranges = [];
@@ -122,7 +122,19 @@ function getClosedRanges(pts) {
 }
 
 // ── Chart ─────────────────────────────────────────────────────────────────────
+function fmtTickMs(ms) {
+  const d = new Date(ms);
+  return DAYS[d.getUTCDay()] + ' ' + pad2(d.getUTCHours()) + ':' + pad2(d.getUTCMinutes());
+}
+
+function fmtTooltipMs(ms) {
+  const d = new Date(ms);
+  return DAYS[d.getUTCDay()] + ' ' + MONTHS[d.getUTCMonth()] + ' ' + d.getUTCDate() +
+         ', ' + pad2(d.getUTCHours()) + ':' + pad2(d.getUTCMinutes()) + ' UTC';
+}
+
 function renderChart(seriesData) {
+  if (typeof Chart === 'undefined') throw new Error('Chart.js not loaded');
   lastSeries = seriesData;
   const canvas = document.getElementById('main-chart');
   const noData = document.getElementById('chart-no-data');
@@ -188,14 +200,15 @@ function renderChart(seriesData) {
       interaction: { mode: 'index', intersect: false },
       scales: {
         x: {
-          type: 'time',
-          time: {
-            tooltipFormat: 'MMM d, HH:mm',
-            displayFormats: { hour: 'MMM d HH:mm', day: 'MMM d' },
-          },
+          type: 'linear',
           grid:   { color: 'rgba(255,255,255,0.05)' },
-          ticks:  { color: '#7a9ab5', maxTicksLimit: 7, font: { size: 11 } },
           border: { color: 'rgba(255,255,255,0.08)' },
+          ticks: {
+            color: '#7a9ab5',
+            maxTicksLimit: 7,
+            font: { size: 11 },
+            callback: v => fmtTickMs(v),
+          },
         },
         y: {
           grid:   { color: 'rgba(255,255,255,0.05)' },
@@ -220,6 +233,7 @@ function renderChart(seriesData) {
           bodyColor: '#e0e8f0',
           padding: 10,
           callbacks: {
+            title: items => items.length ? fmtTooltipMs(items[0].parsed.x) : '',
             label: ctx => {
               const v = ctx.parsed.y;
               if (v == null) return null;
@@ -390,20 +404,25 @@ function render(data) {
   badge.textContent = open ? 'US Market Open' : 'US Market Closed';
   badge.className   = 'market-badge ' + (open ? 'open' : 'closed');
 
-  // Headline
+  // Headline, cards, episodes — rendered first so a chart error can't block them
   const { text, cls } = buildHeadline(data?.latest || null);
   const hl = document.getElementById('headline');
   hl.textContent = text;
   hl.className   = 'headline-box' + (cls ? ' ' + cls : '');
 
-  // Cards
   renderCards(data?.latest || null);
-
-  // Chart
-  renderChart(data?.series || {});
-
-  // Episodes
   renderEpisodes(data?.episodes || []);
+
+  // Chart last — isolated so errors here don't affect the rest of the page
+  try {
+    renderChart(data?.series || {});
+  } catch (err) {
+    console.error('Chart error:', err);
+    const noData = document.getElementById('chart-no-data');
+    if (noData) { noData.textContent = 'Chart unavailable.'; noData.hidden = false; }
+    const canvas = document.getElementById('main-chart');
+    if (canvas) canvas.style.display = 'none';
+  }
 }
 
 // ── Fetch loop ────────────────────────────────────────────────────────────────
