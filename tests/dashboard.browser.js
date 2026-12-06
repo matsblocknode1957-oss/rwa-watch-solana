@@ -58,11 +58,18 @@ function ok(label, cond) {
   const canvasVisible = await page.$eval('#main-chart', el => el.style.display !== 'none');
   ok('Chart canvas is visible', canvasVisible);
 
-  // ── 7. Chart-no-data overlay is hidden ─────────────────────────────────────
+  // ── 7. Chart-no-data overlay: hidden attribute is set ─────────────────────
   const noDataHidden = await page.$eval('#chart-no-data', el => el.hidden);
-  ok('Chart-no-data overlay is hidden', noDataHidden);
+  ok('Chart-no-data overlay: hidden attr set', noDataHidden);
 
-  // ── 8. No "date adapter" error in console ──────────────────────────────────
+  // ── 8. Chart-no-data overlay: not visually shown (computed style) ──────────
+  //   Verifies [hidden] { display: none !important } beats display:flex on the class.
+  const noDataInvisible = await page.$eval('#chart-no-data', el =>
+    window.getComputedStyle(el).display === 'none'
+  );
+  ok('Chart-no-data overlay: not visible (computed style)', noDataInvisible);
+
+  // ── 10. No "date adapter" error in console ─────────────────────────────────
   const adapterErr = consoleErrors.some(e => e.toLowerCase().includes('date adapter') || e.toLowerCase().includes('not implemented'));
   ok('No date-adapter error', !adapterErr);
 

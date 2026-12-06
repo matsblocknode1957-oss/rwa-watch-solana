@@ -87,8 +87,10 @@ const closedPeriodsPlugin = {
     const { ctx, chartArea, scales } = chart;
     const xs = scales.x;
     if (!xs || !chartArea) return;
+
     ctx.save();
-    ctx.fillStyle = 'rgba(0,0,0,0.28)';
+    let needLabel = true;
+
     for (const [from, to] of ranges) {
       const x1 = xs.getPixelForValue(from);
       const x2 = xs.getPixelForValue(to);
@@ -96,8 +98,26 @@ const closedPeriodsPlugin = {
       const cx1 = Math.max(x1, chartArea.left);
       const cx2 = Math.min(x2, chartArea.right);
       if (cx2 <= cx1) continue;
+
+      // Light slate fill — visible against dark navy but not distracting
+      ctx.fillStyle = 'rgba(148,163,184,0.11)';
       ctx.fillRect(cx1, chartArea.top, cx2 - cx1, chartArea.height);
+
+      // "US market closed" label in the first block that is wide enough
+      if (needLabel) {
+        ctx.font = '10px system-ui, sans-serif';
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'top';
+        const label = 'US market closed';
+        const tw = ctx.measureText(label).width;
+        if (cx2 - cx1 > tw + 10) {
+          ctx.fillStyle = 'rgba(148,163,184,0.5)';
+          ctx.fillText(label, cx1 + 5, chartArea.top + 5);
+          needLabel = false;
+        }
+      }
     }
+
     ctx.restore();
   },
 };
