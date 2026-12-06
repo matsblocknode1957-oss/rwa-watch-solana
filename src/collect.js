@@ -59,14 +59,15 @@ async function collectAsset(asset, marketOpen) {
   };
 }
 
-// ── Fetch full price history for frozen-oracle check ──────────────────────────
+// ── Fetch price history for frozen-oracle check (last 4 days ≈ 384 readings) ──
 async function fetchRecentRows(symbol) {
+  const since = new Date(Date.now() - 4 * 24 * 60 * 60 * 1000).toISOString();
   const { data, error } = await supabase
     .from('rwa_snapshots')
     .select('kamino_price, token_price, observed_at')
     .eq('symbol', symbol)
-    .order('observed_at', { ascending: false })
-    .limit(10000);
+    .gte('observed_at', since)
+    .order('observed_at', { ascending: false });
   if (error) {
     console.warn(`  history fetch failed for ${symbol}: ${error.message}`);
     return [];
