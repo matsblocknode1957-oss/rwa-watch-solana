@@ -1,3138 +1,885 @@
 {
   "latest": {
     "NVDAx": {
-      "token_price": 134.21,
+      "token_price": 142.74674478,
       "oracle": "Kamino Scope (Chainlink Data Streams)",
-      "oracle_price": 134.98,
-      "gap_pct": -0.57,
-      "verdict": "OK",
-      "oracle_frozen": false,
-      "frozen_since": null,
+      "oracle_price": 139.12624582,
+      "gap_pct": 2.6023,
+      "verdict": "CAUTION",
+      "oracle_frozen": true,
+      "frozen_since": "2026-12-04T21:17:38.606+00:00",
       "market_open": false,
-      "observed_at": "2026-12-06T03:00:00Z"
+      "observed_at": "2026-12-06T20:16:30.156+00:00"
     },
     "SPYx": {
-      "token_price": 597.8,
+      "token_price": 734.95780104,
       "oracle": "Kamino Scope (Chainlink Data Streams)",
-      "oracle_price": 598.5,
-      "gap_pct": -0.12,
+      "oracle_price": 733.66280852,
+      "gap_pct": 0.1765,
       "verdict": "OK",
-      "oracle_frozen": false,
-      "frozen_since": null,
+      "oracle_frozen": true,
+      "frozen_since": "2026-12-05T21:46:35.719+00:00",
       "market_open": false,
-      "observed_at": "2026-12-06T03:00:00Z"
+      "observed_at": "2026-12-06T20:16:30.244+00:00"
     },
     "TSLAx": {
-      "token_price": 398.1,
+      "token_price": 414.29721824,
       "oracle": "Kamino Scope (Chainlink Data Streams)",
-      "oracle_price": 412,
-      "gap_pct": -3.37,
-      "verdict": "DO_NOT_TRUST",
-      "oracle_frozen": false,
-      "frozen_since": null,
-      "market_open": false,
-      "observed_at": "2026-12-06T03:00:00Z"
-    },
-    "QQQx": {
-      "token_price": 518.44,
-      "oracle": "Kamino Scope (Chainlink Data Streams)",
-      "oracle_price": 519.2,
-      "gap_pct": -0.15,
+      "oracle_price": 410.65,
+      "gap_pct": 0.8882,
       "verdict": "OK",
       "oracle_frozen": false,
       "frozen_since": null,
       "market_open": false,
-      "observed_at": "2026-12-06T03:00:00Z"
+      "observed_at": "2026-12-06T20:16:30.134+00:00"
+    },
+    "QQQx": {
+      "token_price": 661.19996531,
+      "oracle": "Kamino Scope (Chainlink Data Streams)",
+      "oracle_price": 656.90750281,
+      "gap_pct": 0.6534,
+      "verdict": "OK",
+      "oracle_frozen": true,
+      "frozen_since": "2026-12-04T21:47:11.336+00:00",
+      "market_open": false,
+      "observed_at": "2026-12-06T20:16:30.078+00:00"
     }
   },
   "series": {
     "NVDAx": [
       {
-        "t": "2026-11-29T04:45:00.000Z",
-        "token_price": 134.38,
-        "oracle_price": 134.08,
-        "gap_pct": 0.224,
+        "t": "2026-12-04T20:56:25.93+00:00",
+        "token_price": 139.1163294,
+        "oracle_price": 139.07109071,
+        "gap_pct": 0.0325,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T06:30:00.000Z",
-        "token_price": 134.02,
-        "oracle_price": 134,
-        "gap_pct": 0.015,
+        "t": "2026-12-04T21:17:38.606+00:00",
+        "token_price": 138.95859025,
+        "oracle_price": 139.12624582,
+        "gap_pct": -0.1205,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T08:15:00.000Z",
-        "token_price": 133.73,
-        "oracle_price": 133.95,
-        "gap_pct": -0.164,
+        "t": "2026-12-04T21:30:23.396+00:00",
+        "token_price": 138.84428221,
+        "oracle_price": 139.12624582,
+        "gap_pct": -0.2027,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T10:00:00.000Z",
-        "token_price": 133.35,
-        "oracle_price": 133.87,
-        "gap_pct": -0.388,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-29T11:45:00.000Z",
-        "token_price": 133.31,
-        "oracle_price": 133.86,
-        "gap_pct": -0.411,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-29T13:30:00.000Z",
-        "token_price": 133.19,
-        "oracle_price": 133.84,
-        "gap_pct": -0.486,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-29T15:15:00.000Z",
-        "token_price": 133.24,
-        "oracle_price": 133.85,
-        "gap_pct": -0.456,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-29T17:00:00.000Z",
-        "token_price": 133.65,
-        "oracle_price": 133.93,
-        "gap_pct": -0.209,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-29T18:45:00.000Z",
-        "token_price": 133.89,
-        "oracle_price": 133.98,
-        "gap_pct": -0.067,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-29T20:30:00.000Z",
-        "token_price": 134.08,
-        "oracle_price": 134.02,
-        "gap_pct": 0.045,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-29T22:15:00.000Z",
-        "token_price": 134.41,
-        "oracle_price": 134.08,
-        "gap_pct": 0.246,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T00:00:00.000Z",
-        "token_price": 134.64,
-        "oracle_price": 134.13,
-        "gap_pct": 0.38,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T01:45:00.000Z",
-        "token_price": 134.9,
-        "oracle_price": 134.18,
-        "gap_pct": 0.537,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T03:30:00.000Z",
-        "token_price": 134.89,
-        "oracle_price": 134.18,
-        "gap_pct": 0.529,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T05:15:00.000Z",
-        "token_price": 134.56,
-        "oracle_price": 134.11,
-        "gap_pct": 0.336,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T07:00:00.000Z",
-        "token_price": 134.52,
-        "oracle_price": 134.1,
-        "gap_pct": 0.313,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T08:45:00.000Z",
-        "token_price": 134.15,
-        "oracle_price": 134.03,
-        "gap_pct": 0.09,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T10:30:00.000Z",
-        "token_price": 133.7,
-        "oracle_price": 133.94,
-        "gap_pct": -0.179,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T12:15:00.000Z",
-        "token_price": 133.46,
-        "oracle_price": 133.89,
-        "gap_pct": -0.321,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T14:00:00.000Z",
-        "token_price": 133.37,
-        "oracle_price": 133.87,
-        "gap_pct": -0.373,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T15:45:00.000Z",
-        "token_price": 133.18,
-        "oracle_price": 133.84,
-        "gap_pct": -0.493,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T17:30:00.000Z",
-        "token_price": 133.31,
-        "oracle_price": 133.86,
-        "gap_pct": -0.411,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T19:15:00.000Z",
-        "token_price": 133.41,
-        "oracle_price": 133.88,
-        "gap_pct": -0.351,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T21:00:00.000Z",
-        "token_price": 133.6,
-        "oracle_price": 133.92,
-        "gap_pct": -0.239,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T22:45:00.000Z",
-        "token_price": 133.82,
-        "oracle_price": 133.96,
-        "gap_pct": -0.105,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T00:30:00.000Z",
-        "token_price": 134.17,
-        "oracle_price": 134.03,
-        "gap_pct": 0.104,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T02:15:00.000Z",
-        "token_price": 134.41,
-        "oracle_price": 134.08,
-        "gap_pct": 0.246,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T04:00:00.000Z",
-        "token_price": 134.75,
-        "oracle_price": 134.15,
-        "gap_pct": 0.447,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T05:45:00.000Z",
-        "token_price": 134.66,
-        "oracle_price": 134.13,
-        "gap_pct": 0.395,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T07:30:00.000Z",
-        "token_price": 134.68,
-        "oracle_price": 134.14,
-        "gap_pct": 0.403,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T09:15:00.000Z",
-        "token_price": 134.72,
-        "oracle_price": 134.14,
-        "gap_pct": 0.432,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T11:00:00.000Z",
-        "token_price": 134.38,
-        "oracle_price": 134.08,
-        "gap_pct": 0.224,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T12:45:00.000Z",
-        "token_price": 134.17,
-        "oracle_price": 134.03,
-        "gap_pct": 0.104,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T14:30:00.000Z",
-        "token_price": 133.76,
-        "oracle_price": 133.95,
-        "gap_pct": -0.142,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T16:15:00.000Z",
-        "token_price": 133.32,
-        "oracle_price": 133.86,
-        "gap_pct": -0.403,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T18:00:00.000Z",
-        "token_price": 133.41,
-        "oracle_price": 133.88,
-        "gap_pct": -0.351,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T19:45:00.000Z",
-        "token_price": 133.34,
-        "oracle_price": 133.87,
-        "gap_pct": -0.396,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T21:30:00.000Z",
-        "token_price": 133.29,
-        "oracle_price": 133.86,
-        "gap_pct": -0.426,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T23:15:00.000Z",
-        "token_price": 133.38,
-        "oracle_price": 133.88,
-        "gap_pct": -0.373,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T01:00:00.000Z",
-        "token_price": 133.75,
-        "oracle_price": 133.95,
-        "gap_pct": -0.149,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T02:45:00.000Z",
-        "token_price": 133.86,
-        "oracle_price": 133.97,
-        "gap_pct": -0.082,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T04:30:00.000Z",
-        "token_price": 134.39,
-        "oracle_price": 134.08,
-        "gap_pct": 0.231,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T06:15:00.000Z",
-        "token_price": 134.69,
-        "oracle_price": 134.14,
-        "gap_pct": 0.41,
-        "verdict": "OK",
+        "t": "2026-12-04T21:47:11.417+00:00",
+        "token_price": 135.81599782,
+        "oracle_price": 139.12624582,
+        "gap_pct": -2.3793,
+        "verdict": "CAUTION",
         "oracle_frozen": false
       },
       {
-        "t": "2026-12-02T08:00:00.000Z",
-        "token_price": 134.6,
-        "oracle_price": 134.12,
-        "gap_pct": 0.358,
+        "t": "2026-12-04T22:02:38.105+00:00",
+        "token_price": 137.97744033,
+        "oracle_price": 139.12624582,
+        "gap_pct": -0.8257,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-12-02T09:45:00.000Z",
-        "token_price": 134.87,
-        "oracle_price": 134.17,
-        "gap_pct": 0.522,
+        "t": "2026-12-04T22:17:28.38+00:00",
+        "token_price": 137.13727977,
+        "oracle_price": 139.12624582,
+        "gap_pct": -1.4296,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-12-02T11:30:00.000Z",
-        "token_price": 134.87,
-        "oracle_price": 134.17,
-        "gap_pct": 0.522,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T13:15:00.000Z",
-        "token_price": 134.47,
-        "oracle_price": 134.09,
-        "gap_pct": 0.283,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T15:00:00.000Z",
-        "token_price": 134.35,
-        "oracle_price": 134.07,
-        "gap_pct": 0.209,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T16:45:00.000Z",
-        "token_price": 133.84,
-        "oracle_price": 133.97,
-        "gap_pct": -0.097,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T18:30:00.000Z",
-        "token_price": 133.72,
-        "oracle_price": 133.94,
-        "gap_pct": -0.164,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T20:15:00.000Z",
-        "token_price": 133.39,
-        "oracle_price": 133.88,
-        "gap_pct": -0.366,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T22:00:00.000Z",
-        "token_price": 133.09,
-        "oracle_price": 133.82,
-        "gap_pct": -0.546,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T23:45:00.000Z",
-        "token_price": 133.05,
-        "oracle_price": 133.81,
-        "gap_pct": -0.568,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T01:30:00.000Z",
-        "token_price": 133.14,
-        "oracle_price": 133.83,
-        "gap_pct": -0.516,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T03:15:00.000Z",
-        "token_price": 133.47,
-        "oracle_price": 133.89,
-        "gap_pct": -0.314,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T05:00:00.000Z",
-        "token_price": 133.87,
-        "oracle_price": 133.97,
-        "gap_pct": -0.075,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T06:45:00.000Z",
-        "token_price": 134.04,
-        "oracle_price": 134.01,
-        "gap_pct": 0.022,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T08:30:00.000Z",
-        "token_price": 134.29,
-        "oracle_price": 134.06,
-        "gap_pct": 0.172,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T10:15:00.000Z",
-        "token_price": 134.54,
-        "oracle_price": 134.11,
-        "gap_pct": 0.321,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T12:00:00.000Z",
-        "token_price": 134.89,
-        "oracle_price": 134.18,
-        "gap_pct": 0.529,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T13:45:00.000Z",
-        "token_price": 134.91,
-        "oracle_price": 134.18,
-        "gap_pct": 0.544,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T15:30:00.000Z",
-        "token_price": 134.66,
-        "oracle_price": 134.13,
-        "gap_pct": 0.395,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T17:15:00.000Z",
-        "token_price": 134.42,
-        "oracle_price": 134.08,
-        "gap_pct": 0.254,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T19:00:00.000Z",
-        "token_price": 134.07,
-        "oracle_price": 134.01,
-        "gap_pct": 0.045,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T20:45:00.000Z",
-        "token_price": 133.81,
-        "oracle_price": 133.96,
-        "gap_pct": -0.112,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T22:30:00.000Z",
-        "token_price": 133.56,
-        "oracle_price": 133.91,
-        "gap_pct": -0.261,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T00:15:00.000Z",
-        "token_price": 133.22,
-        "oracle_price": 133.84,
-        "gap_pct": -0.463,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T02:00:00.000Z",
-        "token_price": 133.16,
-        "oracle_price": 133.83,
-        "gap_pct": -0.501,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T03:45:00.000Z",
-        "token_price": 133.2,
-        "oracle_price": 133.84,
-        "gap_pct": -0.478,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T05:30:00.000Z",
-        "token_price": 133.31,
-        "oracle_price": 133.86,
-        "gap_pct": -0.411,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T07:15:00.000Z",
-        "token_price": 133.52,
-        "oracle_price": 133.9,
-        "gap_pct": -0.284,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T09:00:00.000Z",
-        "token_price": 133.96,
-        "oracle_price": 133.99,
-        "gap_pct": -0.022,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T10:45:00.000Z",
-        "token_price": 134.32,
-        "oracle_price": 134.06,
-        "gap_pct": 0.194,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T12:30:00.000Z",
-        "token_price": 134.54,
-        "oracle_price": 134.11,
-        "gap_pct": 0.321,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T14:15:00.000Z",
-        "token_price": 134.54,
-        "oracle_price": 134.11,
-        "gap_pct": 0.321,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T16:00:00.000Z",
-        "token_price": 134.85,
-        "oracle_price": 134.17,
-        "gap_pct": 0.507,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T17:45:00.000Z",
-        "token_price": 134.71,
-        "oracle_price": 134.14,
-        "gap_pct": 0.425,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T19:30:00.000Z",
-        "token_price": 134.76,
-        "oracle_price": 134.15,
-        "gap_pct": 0.455,
-        "verdict": "OK",
+        "t": "2026-12-04T22:30:53.981+00:00",
+        "token_price": 136.23953867,
+        "oracle_price": 139.12624582,
+        "gap_pct": -2.0749,
+        "verdict": "CAUTION",
         "oracle_frozen": false
       },
       {
-        "t": "2026-12-04T21:15:00.000Z",
-        "token_price": 134.28,
-        "oracle_price": 134.06,
-        "gap_pct": 0.164,
-        "verdict": "OK",
+        "t": "2026-12-04T22:45:17.897+00:00",
+        "token_price": 135.81605811,
+        "oracle_price": 139.12624582,
+        "gap_pct": -2.3793,
+        "verdict": "CAUTION",
         "oracle_frozen": false
       },
       {
-        "t": "2026-12-04T23:00:00.000Z",
-        "token_price": 134.09,
-        "oracle_price": 134.02,
-        "gap_pct": 0.052,
-        "verdict": "OK",
+        "t": "2026-12-04T23:01:22.801+00:00",
+        "token_price": 134.45638822,
+        "oracle_price": 139.12624582,
+        "gap_pct": -3.3566,
+        "verdict": "DO_NOT_TRUST",
         "oracle_frozen": false
       },
       {
-        "t": "2026-12-05T00:45:00.000Z",
-        "token_price": 133.91,
-        "oracle_price": 133.98,
-        "gap_pct": -0.052,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "t": "2026-12-04T23:16:05.836+00:00",
+        "token_price": 133.73277116,
+        "oracle_price": 139.12624582,
+        "gap_pct": -3.8767,
+        "verdict": "DO_NOT_TRUST",
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T02:30:00.000Z",
-        "token_price": 133.57,
-        "oracle_price": 133.91,
-        "gap_pct": -0.254,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "t": "2026-12-04T23:32:31.806+00:00",
+        "token_price": 133.9342906,
+        "oracle_price": 139.12624582,
+        "gap_pct": -3.7318,
+        "verdict": "DO_NOT_TRUST",
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T04:15:00.000Z",
-        "token_price": 133.19,
-        "oracle_price": 133.84,
-        "gap_pct": -0.486,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "t": "2026-12-04T23:45:12.33+00:00",
+        "token_price": 134.57263762,
+        "oracle_price": 139.12624582,
+        "gap_pct": -3.273,
+        "verdict": "DO_NOT_TRUST",
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T06:00:00.000Z",
-        "token_price": 133.21,
-        "oracle_price": 133.84,
-        "gap_pct": -0.471,
+        "t": "2026-12-06T17:17:40.23+00:00",
+        "token_price": 140.2281433,
+        "oracle_price": 139.12624582,
+        "gap_pct": 0.792,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T07:45:00.000Z",
-        "token_price": 133.09,
-        "oracle_price": 133.82,
-        "gap_pct": -0.546,
+        "t": "2026-12-06T17:32:37.997+00:00",
+        "token_price": 140.94238233,
+        "oracle_price": 139.12624582,
+        "gap_pct": 1.3054,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T09:30:00.000Z",
-        "token_price": 133.36,
-        "oracle_price": 133.87,
-        "gap_pct": -0.381,
+        "t": "2026-12-06T17:47:06.907+00:00",
+        "token_price": 140.93883664,
+        "oracle_price": 139.12624582,
+        "gap_pct": 1.3028,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T11:15:00.000Z",
-        "token_price": 133.67,
-        "oracle_price": 133.93,
-        "gap_pct": -0.194,
+        "t": "2026-12-06T18:01:51.025+00:00",
+        "token_price": 140.84989189,
+        "oracle_price": 139.12624582,
+        "gap_pct": 1.2389,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T13:00:00.000Z",
-        "token_price": 133.88,
-        "oracle_price": 133.98,
-        "gap_pct": -0.075,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "t": "2026-12-06T18:16:41.821+00:00",
+        "token_price": 141.32128713,
+        "oracle_price": 139.12624582,
+        "gap_pct": 1.5777,
+        "verdict": "CAUTION",
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T14:45:00.000Z",
-        "token_price": 134.26,
-        "oracle_price": 134.05,
-        "gap_pct": 0.157,
+        "t": "2026-12-06T18:32:41.926+00:00",
+        "token_price": 140.76261371,
+        "oracle_price": 139.12624582,
+        "gap_pct": 1.1762,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T16:30:00.000Z",
-        "token_price": 134.68,
-        "oracle_price": 134.14,
-        "gap_pct": 0.403,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "t": "2026-12-06T18:47:18.962+00:00",
+        "token_price": 141.94551632,
+        "oracle_price": 139.12624582,
+        "gap_pct": 2.0264,
+        "verdict": "CAUTION",
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T18:15:00.000Z",
-        "token_price": 134.65,
-        "oracle_price": 134.13,
-        "gap_pct": 0.388,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "t": "2026-12-06T19:00:40.241+00:00",
+        "token_price": 141.42274169,
+        "oracle_price": 139.12624582,
+        "gap_pct": 1.6507,
+        "verdict": "CAUTION",
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T20:00:00.000Z",
-        "token_price": 134.95,
-        "oracle_price": 134.19,
-        "gap_pct": 0.566,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "t": "2026-12-06T19:15:37.45+00:00",
+        "token_price": 141.48337729,
+        "oracle_price": 139.12624582,
+        "gap_pct": 1.6942,
+        "verdict": "CAUTION",
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T21:45:00.000Z",
-        "token_price": 134.73,
-        "oracle_price": 134.15,
-        "gap_pct": 0.432,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "t": "2026-12-06T19:32:48.362+00:00",
+        "token_price": 141.88063112,
+        "oracle_price": 139.12624582,
+        "gap_pct": 1.9798,
+        "verdict": "CAUTION",
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T23:30:00.000Z",
-        "token_price": 134.62,
-        "oracle_price": 134.12,
-        "gap_pct": 0.373,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "t": "2026-12-06T19:47:22.291+00:00",
+        "token_price": 142.2542339,
+        "oracle_price": 139.12624582,
+        "gap_pct": 2.2483,
+        "verdict": "CAUTION",
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-06T01:15:00.000Z",
-        "token_price": 134.43,
-        "oracle_price": 134.09,
-        "gap_pct": 0.254,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "t": "2026-12-06T20:02:40.119+00:00",
+        "token_price": 142.14723155,
+        "oracle_price": 139.12624582,
+        "gap_pct": 2.1714,
+        "verdict": "CAUTION",
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-06T03:00:00.000Z",
-        "token_price": 134.07,
-        "oracle_price": 134.01,
-        "gap_pct": 0.045,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "t": "2026-12-06T20:16:30.156+00:00",
+        "token_price": 142.74674478,
+        "oracle_price": 139.12624582,
+        "gap_pct": 2.6023,
+        "verdict": "CAUTION",
+        "oracle_frozen": true
       }
     ],
     "SPYx": [
       {
-        "t": "2026-11-29T04:45:00.000Z",
-        "token_price": 598.31,
-        "oracle_price": 598.06,
-        "gap_pct": 0.042,
+        "t": "2026-12-04T20:56:25.991+00:00",
+        "token_price": 732.45867474,
+        "oracle_price": 733.94490127,
+        "gap_pct": -0.2025,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T06:30:00.000Z",
-        "token_price": 598.02,
-        "oracle_price": 598,
-        "gap_pct": 0.003,
+        "t": "2026-12-04T21:17:38.722+00:00",
+        "token_price": 734.79924009,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.1549,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T08:15:00.000Z",
-        "token_price": 597.61,
-        "oracle_price": 597.92,
-        "gap_pct": -0.052,
+        "t": "2026-12-04T21:30:23.267+00:00",
+        "token_price": 734.61467872,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.1297,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T10:00:00.000Z",
-        "token_price": 597.4,
-        "oracle_price": 597.88,
-        "gap_pct": -0.08,
+        "t": "2026-12-04T21:47:11.409+00:00",
+        "token_price": 731.64073685,
+        "oracle_price": 733.66280852,
+        "gap_pct": -0.2756,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T11:45:00.000Z",
-        "token_price": 597.15,
-        "oracle_price": 597.83,
-        "gap_pct": -0.114,
+        "t": "2026-12-04T22:02:38.081+00:00",
+        "token_price": 733.81346893,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.0205,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T13:30:00.000Z",
-        "token_price": 597.1,
-        "oracle_price": 597.82,
-        "gap_pct": -0.12,
+        "t": "2026-12-04T22:17:28.376+00:00",
+        "token_price": 732.18571503,
+        "oracle_price": 733.66280852,
+        "gap_pct": -0.2013,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T15:15:00.000Z",
-        "token_price": 597.37,
-        "oracle_price": 597.87,
-        "gap_pct": -0.084,
+        "t": "2026-12-04T22:30:54.075+00:00",
+        "token_price": 733.97656809,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.0428,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T17:00:00.000Z",
-        "token_price": 597.56,
-        "oracle_price": 597.91,
-        "gap_pct": -0.059,
+        "t": "2026-12-04T22:45:17.937+00:00",
+        "token_price": 735.90923044,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.3062,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T18:45:00.000Z",
-        "token_price": 597.68,
-        "oracle_price": 597.94,
-        "gap_pct": -0.043,
+        "t": "2026-12-04T23:01:22.874+00:00",
+        "token_price": 730.27303619,
+        "oracle_price": 733.66280852,
+        "gap_pct": -0.462,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T20:30:00.000Z",
-        "token_price": 598.1,
-        "oracle_price": 598.02,
-        "gap_pct": 0.013,
+        "t": "2026-12-04T23:16:05.969+00:00",
+        "token_price": 728.90817405,
+        "oracle_price": 733.66280852,
+        "gap_pct": -0.6481,
         "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-29T22:15:00.000Z",
-        "token_price": 598.47,
-        "oracle_price": 598.09,
-        "gap_pct": 0.064,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T00:00:00.000Z",
-        "token_price": 598.78,
-        "oracle_price": 598.16,
-        "gap_pct": 0.104,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T01:45:00.000Z",
-        "token_price": 598.72,
-        "oracle_price": 598.14,
-        "gap_pct": 0.097,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T03:30:00.000Z",
-        "token_price": 598.84,
-        "oracle_price": 598.17,
-        "gap_pct": 0.112,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T05:15:00.000Z",
-        "token_price": 598.59,
-        "oracle_price": 598.12,
-        "gap_pct": 0.079,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T07:00:00.000Z",
-        "token_price": 598.53,
-        "oracle_price": 598.11,
-        "gap_pct": 0.07,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T08:45:00.000Z",
-        "token_price": 598.04,
-        "oracle_price": 598.01,
-        "gap_pct": 0.005,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T10:30:00.000Z",
-        "token_price": 597.91,
-        "oracle_price": 597.98,
-        "gap_pct": -0.012,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T12:15:00.000Z",
-        "token_price": 597.39,
-        "oracle_price": 597.88,
-        "gap_pct": -0.082,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T14:00:00.000Z",
-        "token_price": 597.3,
-        "oracle_price": 597.86,
-        "gap_pct": -0.094,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T15:45:00.000Z",
-        "token_price": 597.28,
-        "oracle_price": 597.86,
-        "gap_pct": -0.097,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T17:30:00.000Z",
-        "token_price": 597.19,
-        "oracle_price": 597.84,
-        "gap_pct": -0.109,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T19:15:00.000Z",
-        "token_price": 597.43,
-        "oracle_price": 597.89,
-        "gap_pct": -0.077,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T21:00:00.000Z",
-        "token_price": 597.63,
-        "oracle_price": 597.93,
-        "gap_pct": -0.05,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T22:45:00.000Z",
-        "token_price": 597.89,
-        "oracle_price": 597.98,
-        "gap_pct": -0.015,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T00:30:00.000Z",
-        "token_price": 598.29,
-        "oracle_price": 598.06,
-        "gap_pct": 0.038,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T02:15:00.000Z",
-        "token_price": 598.41,
-        "oracle_price": 598.08,
-        "gap_pct": 0.055,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T04:00:00.000Z",
-        "token_price": 598.71,
-        "oracle_price": 598.14,
-        "gap_pct": 0.095,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T05:45:00.000Z",
-        "token_price": 598.86,
-        "oracle_price": 598.17,
-        "gap_pct": 0.115,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T07:30:00.000Z",
-        "token_price": 598.69,
-        "oracle_price": 598.14,
-        "gap_pct": 0.092,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T09:15:00.000Z",
-        "token_price": 598.76,
-        "oracle_price": 598.15,
-        "gap_pct": 0.102,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T11:00:00.000Z",
-        "token_price": 598.36,
-        "oracle_price": 598.07,
-        "gap_pct": 0.048,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T12:45:00.000Z",
-        "token_price": 597.96,
-        "oracle_price": 597.99,
-        "gap_pct": -0.005,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T14:30:00.000Z",
-        "token_price": 597.67,
-        "oracle_price": 597.93,
-        "gap_pct": -0.043,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T16:15:00.000Z",
-        "token_price": 597.38,
-        "oracle_price": 597.88,
-        "gap_pct": -0.084,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T18:00:00.000Z",
-        "token_price": 597.41,
-        "oracle_price": 597.88,
-        "gap_pct": -0.079,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T19:45:00.000Z",
-        "token_price": 597.3,
-        "oracle_price": 597.86,
-        "gap_pct": -0.094,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T21:30:00.000Z",
-        "token_price": 597.31,
-        "oracle_price": 597.86,
-        "gap_pct": -0.092,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T23:15:00.000Z",
-        "token_price": 597.29,
-        "oracle_price": 597.86,
-        "gap_pct": -0.095,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T01:00:00.000Z",
-        "token_price": 597.67,
-        "oracle_price": 597.93,
-        "gap_pct": -0.043,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T02:45:00.000Z",
-        "token_price": 598,
-        "oracle_price": 598,
-        "gap_pct": 0,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T04:30:00.000Z",
-        "token_price": 598.19,
-        "oracle_price": 598.04,
-        "gap_pct": 0.025,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T06:15:00.000Z",
-        "token_price": 598.44,
-        "oracle_price": 598.09,
-        "gap_pct": 0.059,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T08:00:00.000Z",
-        "token_price": 598.67,
-        "oracle_price": 598.13,
-        "gap_pct": 0.09,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T09:45:00.000Z",
-        "token_price": 598.89,
-        "oracle_price": 598.18,
-        "gap_pct": 0.119,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T11:30:00.000Z",
-        "token_price": 598.84,
-        "oracle_price": 598.17,
-        "gap_pct": 0.112,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T13:15:00.000Z",
-        "token_price": 598.59,
-        "oracle_price": 598.12,
-        "gap_pct": 0.079,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T15:00:00.000Z",
-        "token_price": 598.35,
-        "oracle_price": 598.07,
-        "gap_pct": 0.047,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T16:45:00.000Z",
-        "token_price": 598.02,
-        "oracle_price": 598,
-        "gap_pct": 0.003,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T18:30:00.000Z",
-        "token_price": 597.53,
-        "oracle_price": 597.91,
-        "gap_pct": -0.064,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T20:15:00.000Z",
-        "token_price": 597.37,
-        "oracle_price": 597.87,
-        "gap_pct": -0.084,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T22:00:00.000Z",
-        "token_price": 597.39,
-        "oracle_price": 597.88,
-        "gap_pct": -0.082,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T23:45:00.000Z",
-        "token_price": 597.16,
-        "oracle_price": 597.83,
-        "gap_pct": -0.112,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T01:30:00.000Z",
-        "token_price": 597.35,
-        "oracle_price": 597.87,
-        "gap_pct": -0.087,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T03:15:00.000Z",
-        "token_price": 597.59,
-        "oracle_price": 597.92,
-        "gap_pct": -0.055,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T05:00:00.000Z",
-        "token_price": 597.85,
-        "oracle_price": 597.97,
-        "gap_pct": -0.02,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T06:45:00.000Z",
-        "token_price": 598.11,
-        "oracle_price": 598.02,
-        "gap_pct": 0.015,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T08:30:00.000Z",
-        "token_price": 598.48,
-        "oracle_price": 598.1,
-        "gap_pct": 0.064,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T10:15:00.000Z",
-        "token_price": 598.52,
-        "oracle_price": 598.1,
-        "gap_pct": 0.07,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T12:00:00.000Z",
-        "token_price": 598.77,
-        "oracle_price": 598.15,
-        "gap_pct": 0.104,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T13:45:00.000Z",
-        "token_price": 598.92,
-        "oracle_price": 598.18,
-        "gap_pct": 0.124,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T15:30:00.000Z",
-        "token_price": 598.7,
-        "oracle_price": 598.14,
-        "gap_pct": 0.094,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T17:15:00.000Z",
-        "token_price": 598.55,
-        "oracle_price": 598.11,
-        "gap_pct": 0.074,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T19:00:00.000Z",
-        "token_price": 598.13,
-        "oracle_price": 598.03,
-        "gap_pct": 0.017,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T20:45:00.000Z",
-        "token_price": 598,
-        "oracle_price": 598,
-        "gap_pct": 0,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T22:30:00.000Z",
-        "token_price": 597.59,
-        "oracle_price": 597.92,
-        "gap_pct": -0.055,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-04T00:15:00.000Z",
-        "token_price": 597.34,
-        "oracle_price": 597.87,
-        "gap_pct": -0.089,
+        "t": "2026-12-04T23:32:31.844+00:00",
+        "token_price": 730.75839657,
+        "oracle_price": 733.66280852,
+        "gap_pct": -0.3959,
         "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T02:00:00.000Z",
-        "token_price": 597.15,
-        "oracle_price": 597.83,
-        "gap_pct": -0.114,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T03:45:00.000Z",
-        "token_price": 597.17,
-        "oracle_price": 597.83,
-        "gap_pct": -0.11,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T05:30:00.000Z",
-        "token_price": 597.31,
-        "oracle_price": 597.86,
-        "gap_pct": -0.092,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T07:15:00.000Z",
-        "token_price": 597.61,
-        "oracle_price": 597.92,
-        "gap_pct": -0.052,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T09:00:00.000Z",
-        "token_price": 597.92,
-        "oracle_price": 597.98,
-        "gap_pct": -0.01,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T10:45:00.000Z",
-        "token_price": 598.18,
-        "oracle_price": 598.04,
-        "gap_pct": 0.023,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T12:30:00.000Z",
-        "token_price": 598.61,
-        "oracle_price": 598.12,
-        "gap_pct": 0.082,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T14:15:00.000Z",
-        "token_price": 598.59,
-        "oracle_price": 598.12,
-        "gap_pct": 0.079,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T16:00:00.000Z",
-        "token_price": 598.65,
-        "oracle_price": 598.13,
-        "gap_pct": 0.087,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-04T17:45:00.000Z",
-        "token_price": 598.76,
-        "oracle_price": 598.15,
-        "gap_pct": 0.102,
+        "t": "2026-12-04T23:45:12.393+00:00",
+        "token_price": 731.57868699,
+        "oracle_price": 733.66280852,
+        "gap_pct": -0.2841,
         "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T19:30:00.000Z",
-        "token_price": 598.63,
-        "oracle_price": 598.13,
-        "gap_pct": 0.084,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T21:15:00.000Z",
-        "token_price": 598.32,
-        "oracle_price": 598.06,
-        "gap_pct": 0.043,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T23:00:00.000Z",
-        "token_price": 598.23,
-        "oracle_price": 598.05,
-        "gap_pct": 0.03,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T00:45:00.000Z",
-        "token_price": 597.7,
-        "oracle_price": 597.94,
-        "gap_pct": -0.04,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T02:30:00.000Z",
-        "token_price": 597.62,
-        "oracle_price": 597.92,
-        "gap_pct": -0.05,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T04:15:00.000Z",
-        "token_price": 597.17,
-        "oracle_price": 597.83,
-        "gap_pct": -0.11,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T06:00:00.000Z",
-        "token_price": 597.24,
-        "oracle_price": 597.85,
-        "gap_pct": -0.102,
+        "t": "2026-12-06T17:17:41.02+00:00",
+        "token_price": 737.8586517,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.5719,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T07:45:00.000Z",
-        "token_price": 597.17,
-        "oracle_price": 597.83,
-        "gap_pct": -0.11,
+        "t": "2026-12-06T17:32:37.806+00:00",
+        "token_price": 735.55019103,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.2573,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T09:30:00.000Z",
-        "token_price": 597.32,
-        "oracle_price": 597.86,
-        "gap_pct": -0.09,
+        "t": "2026-12-06T17:47:06.893+00:00",
+        "token_price": 737.80351147,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.5644,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T11:15:00.000Z",
-        "token_price": 597.55,
-        "oracle_price": 597.91,
-        "gap_pct": -0.06,
+        "t": "2026-12-06T18:01:51.092+00:00",
+        "token_price": 736.35405216,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.3668,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T13:00:00.000Z",
-        "token_price": 598.06,
-        "oracle_price": 598.01,
-        "gap_pct": 0.008,
+        "t": "2026-12-06T18:16:41.873+00:00",
+        "token_price": 737.28373555,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.4935,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T14:45:00.000Z",
-        "token_price": 598.17,
-        "oracle_price": 598.03,
-        "gap_pct": 0.023,
+        "t": "2026-12-06T18:32:41.581+00:00",
+        "token_price": 737.36239179,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.5043,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T16:30:00.000Z",
-        "token_price": 598.58,
-        "oracle_price": 598.12,
-        "gap_pct": 0.077,
+        "t": "2026-12-06T18:47:18.962+00:00",
+        "token_price": 737.6803096,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.5476,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T18:15:00.000Z",
-        "token_price": 598.77,
-        "oracle_price": 598.15,
-        "gap_pct": 0.104,
+        "t": "2026-12-06T19:00:40.192+00:00",
+        "token_price": 734.32678512,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.0905,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T20:00:00.000Z",
-        "token_price": 598.88,
-        "oracle_price": 598.18,
-        "gap_pct": 0.117,
+        "t": "2026-12-06T19:15:37.448+00:00",
+        "token_price": 737.08814039,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.4669,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T21:45:00.000Z",
-        "token_price": 598.63,
-        "oracle_price": 598.13,
-        "gap_pct": 0.084,
+        "t": "2026-12-06T19:32:48.361+00:00",
+        "token_price": 735.01288918,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.184,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T23:30:00.000Z",
-        "token_price": 598.67,
-        "oracle_price": 598.13,
-        "gap_pct": 0.09,
+        "t": "2026-12-06T19:47:22.305+00:00",
+        "token_price": 735.43960711,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.2422,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-06T01:15:00.000Z",
-        "token_price": 598.17,
-        "oracle_price": 598.03,
-        "gap_pct": 0.023,
+        "t": "2026-12-06T20:02:40.104+00:00",
+        "token_price": 734.57695745,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.1246,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-06T03:00:00.000Z",
-        "token_price": 598.1,
-        "oracle_price": 598.02,
-        "gap_pct": 0.013,
+        "t": "2026-12-06T20:16:30.244+00:00",
+        "token_price": 734.95780104,
+        "oracle_price": 733.66280852,
+        "gap_pct": 0.1765,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       }
     ],
     "TSLAx": [
       {
-        "t": "2026-11-29T04:45:00.000Z",
-        "token_price": 412.26,
-        "oracle_price": 412.05,
-        "gap_pct": 0.051,
+        "t": "2026-12-04T20:56:25.904+00:00",
+        "token_price": 410.41250966,
+        "oracle_price": 410.55,
+        "gap_pct": -0.0335,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T06:30:00.000Z",
-        "token_price": 411.9,
-        "oracle_price": 411.98,
-        "gap_pct": -0.019,
+        "t": "2026-12-04T21:17:38.615+00:00",
+        "token_price": 411.53602528,
+        "oracle_price": 410.535,
+        "gap_pct": 0.2438,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T08:15:00.000Z",
-        "token_price": 411.65,
-        "oracle_price": 411.93,
-        "gap_pct": -0.068,
+        "t": "2026-12-04T21:30:23.174+00:00",
+        "token_price": 411.52674444,
+        "oracle_price": 410.65,
+        "gap_pct": 0.2135,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T10:00:00.000Z",
-        "token_price": 411.32,
-        "oracle_price": 411.86,
-        "gap_pct": -0.131,
+        "t": "2026-12-04T21:47:11.516+00:00",
+        "token_price": 409.86054075,
+        "oracle_price": 410.65,
+        "gap_pct": -0.1922,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T11:45:00.000Z",
-        "token_price": 411.11,
-        "oracle_price": 411.82,
-        "gap_pct": -0.172,
+        "t": "2026-12-04T22:02:38.089+00:00",
+        "token_price": 411.60004998,
+        "oracle_price": 410.535,
+        "gap_pct": 0.2594,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T13:30:00.000Z",
-        "token_price": 411.06,
-        "oracle_price": 411.81,
-        "gap_pct": -0.182,
+        "t": "2026-12-04T22:17:28.29+00:00",
+        "token_price": 410.57919875,
+        "oracle_price": 410.795,
+        "gap_pct": -0.0525,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T15:15:00.000Z",
-        "token_price": 411.44,
-        "oracle_price": 411.89,
-        "gap_pct": -0.109,
+        "t": "2026-12-04T22:30:54.262+00:00",
+        "token_price": 410.61152572,
+        "oracle_price": 410.535,
+        "gap_pct": 0.0186,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T17:00:00.000Z",
-        "token_price": 411.4,
-        "oracle_price": 411.88,
-        "gap_pct": -0.117,
+        "t": "2026-12-04T22:45:17.815+00:00",
+        "token_price": 409.44231166,
+        "oracle_price": 410.65,
+        "gap_pct": -0.2941,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T18:45:00.000Z",
-        "token_price": 411.9,
-        "oracle_price": 411.98,
-        "gap_pct": -0.019,
+        "t": "2026-12-04T23:01:22.674+00:00",
+        "token_price": 407.25793609,
+        "oracle_price": 410.535,
+        "gap_pct": -0.7982,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T20:30:00.000Z",
-        "token_price": 412.17,
-        "oracle_price": 412.03,
-        "gap_pct": 0.034,
+        "t": "2026-12-04T23:16:05.816+00:00",
+        "token_price": 406.7672941,
+        "oracle_price": 410.65,
+        "gap_pct": -0.9455,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T22:15:00.000Z",
-        "token_price": 412.39,
-        "oracle_price": 412.08,
-        "gap_pct": 0.075,
+        "t": "2026-12-04T23:32:31.756+00:00",
+        "token_price": 405.79710597,
+        "oracle_price": 410.535,
+        "gap_pct": -1.1541,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T00:00:00.000Z",
-        "token_price": 412.78,
-        "oracle_price": 412.16,
-        "gap_pct": 0.15,
+        "t": "2026-12-04T23:45:12.13+00:00",
+        "token_price": 406.65134398,
+        "oracle_price": 410.535,
+        "gap_pct": -0.946,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T01:45:00.000Z",
-        "token_price": 412.9,
-        "oracle_price": 412.18,
-        "gap_pct": 0.175,
+        "t": "2026-12-06T17:17:40.362+00:00",
+        "token_price": 412.44774667,
+        "oracle_price": 410.65,
+        "gap_pct": 0.4378,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T03:30:00.000Z",
-        "token_price": 412.88,
-        "oracle_price": 412.18,
-        "gap_pct": 0.17,
+        "t": "2026-12-06T17:32:38.06+00:00",
+        "token_price": 413.71535156,
+        "oracle_price": 410.535,
+        "gap_pct": 0.7747,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T05:15:00.000Z",
-        "token_price": 412.53,
-        "oracle_price": 412.11,
-        "gap_pct": 0.102,
+        "t": "2026-12-06T17:47:06.903+00:00",
+        "token_price": 413.88951737,
+        "oracle_price": 410.535,
+        "gap_pct": 0.8171,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T07:00:00.000Z",
-        "token_price": 412.49,
-        "oracle_price": 412.1,
-        "gap_pct": 0.095,
+        "t": "2026-12-06T18:01:51.076+00:00",
+        "token_price": 413.08542776,
+        "oracle_price": 410.65,
+        "gap_pct": 0.5931,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T08:45:00.000Z",
-        "token_price": 412,
-        "oracle_price": 412,
-        "gap_pct": 0,
+        "t": "2026-12-06T18:16:41.885+00:00",
+        "token_price": 414.58119888,
+        "oracle_price": 410.535,
+        "gap_pct": 0.9856,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T10:30:00.000Z",
-        "token_price": 411.98,
-        "oracle_price": 412,
-        "gap_pct": -0.005,
+        "t": "2026-12-06T18:32:41.778+00:00",
+        "token_price": 414.43031757,
+        "oracle_price": 410.535,
+        "gap_pct": 0.9488,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T12:15:00.000Z",
-        "token_price": 411.62,
-        "oracle_price": 411.92,
-        "gap_pct": -0.073,
+        "t": "2026-12-06T18:47:18.925+00:00",
+        "token_price": 414.76353075,
+        "oracle_price": 410.65,
+        "gap_pct": 1.0017,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T14:00:00.000Z",
-        "token_price": 411.17,
-        "oracle_price": 411.83,
-        "gap_pct": -0.16,
+        "t": "2026-12-06T19:00:40.38+00:00",
+        "token_price": 414.73643181,
+        "oracle_price": 410.65,
+        "gap_pct": 0.9951,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T15:45:00.000Z",
-        "token_price": 411.28,
-        "oracle_price": 411.86,
-        "gap_pct": -0.141,
+        "t": "2026-12-06T19:15:37.469+00:00",
+        "token_price": 413.71800096,
+        "oracle_price": 410.65,
+        "gap_pct": 0.7471,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T17:30:00.000Z",
-        "token_price": 411.12,
-        "oracle_price": 411.82,
-        "gap_pct": -0.17,
+        "t": "2026-12-06T19:32:48.374+00:00",
+        "token_price": 413.22060929,
+        "oracle_price": 410.65,
+        "gap_pct": 0.626,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T19:15:00.000Z",
-        "token_price": 411.5,
-        "oracle_price": 411.9,
-        "gap_pct": -0.097,
+        "t": "2026-12-06T19:47:22.302+00:00",
+        "token_price": 413.22834286,
+        "oracle_price": 410.535,
+        "gap_pct": 0.6561,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T21:00:00.000Z",
-        "token_price": 411.69,
-        "oracle_price": 411.94,
-        "gap_pct": -0.061,
+        "t": "2026-12-06T20:02:40.104+00:00",
+        "token_price": 414.74286335,
+        "oracle_price": 410.65,
+        "gap_pct": 0.9967,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T22:45:00.000Z",
-        "token_price": 411.99,
-        "oracle_price": 412,
-        "gap_pct": -0.002,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T00:30:00.000Z",
-        "token_price": 412.34,
-        "oracle_price": 412.07,
-        "gap_pct": 0.066,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T02:15:00.000Z",
-        "token_price": 412.38,
-        "oracle_price": 412.08,
-        "gap_pct": 0.073,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T04:00:00.000Z",
-        "token_price": 412.72,
-        "oracle_price": 412.14,
-        "gap_pct": 0.141,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T05:45:00.000Z",
-        "token_price": 412.68,
-        "oracle_price": 412.14,
-        "gap_pct": 0.131,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T07:30:00.000Z",
-        "token_price": 412.64,
-        "oracle_price": 412.13,
-        "gap_pct": 0.124,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T09:15:00.000Z",
-        "token_price": 412.56,
-        "oracle_price": 412.11,
-        "gap_pct": 0.109,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T11:00:00.000Z",
-        "token_price": 412.47,
-        "oracle_price": 412.09,
-        "gap_pct": 0.092,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T12:45:00.000Z",
-        "token_price": 412.11,
-        "oracle_price": 412.02,
-        "gap_pct": 0.022,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T14:30:00.000Z",
-        "token_price": 411.82,
-        "oracle_price": 411.96,
-        "gap_pct": -0.034,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T16:15:00.000Z",
-        "token_price": 411.41,
-        "oracle_price": 411.88,
-        "gap_pct": -0.114,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T18:00:00.000Z",
-        "token_price": 411.13,
-        "oracle_price": 411.83,
-        "gap_pct": -0.17,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T19:45:00.000Z",
-        "token_price": 411.3,
-        "oracle_price": 411.86,
-        "gap_pct": -0.136,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T21:30:00.000Z",
-        "token_price": 411.15,
-        "oracle_price": 411.83,
-        "gap_pct": -0.165,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T23:15:00.000Z",
-        "token_price": 411.34,
-        "oracle_price": 411.87,
-        "gap_pct": -0.129,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T01:00:00.000Z",
-        "token_price": 411.66,
-        "oracle_price": 411.93,
-        "gap_pct": -0.066,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T02:45:00.000Z",
-        "token_price": 412.09,
-        "oracle_price": 412.02,
-        "gap_pct": 0.017,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T04:30:00.000Z",
-        "token_price": 412.44,
-        "oracle_price": 412.09,
-        "gap_pct": 0.085,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T06:15:00.000Z",
-        "token_price": 412.67,
-        "oracle_price": 412.13,
-        "gap_pct": 0.131,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T08:00:00.000Z",
-        "token_price": 412.6,
-        "oracle_price": 412.12,
-        "gap_pct": 0.116,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T09:45:00.000Z",
-        "token_price": 412.86,
-        "oracle_price": 412.17,
-        "gap_pct": 0.167,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T11:30:00.000Z",
-        "token_price": 412.7,
-        "oracle_price": 412.14,
-        "gap_pct": 0.136,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T13:15:00.000Z",
-        "token_price": 412.59,
-        "oracle_price": 412.12,
-        "gap_pct": 0.114,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T15:00:00.000Z",
-        "token_price": 412.28,
-        "oracle_price": 412.06,
-        "gap_pct": 0.053,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T16:45:00.000Z",
-        "token_price": 411.85,
-        "oracle_price": 411.97,
-        "gap_pct": -0.029,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T18:30:00.000Z",
-        "token_price": 411.53,
-        "oracle_price": 411.91,
-        "gap_pct": -0.092,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T20:15:00.000Z",
-        "token_price": 411.4,
-        "oracle_price": 411.88,
-        "gap_pct": -0.117,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T22:00:00.000Z",
-        "token_price": 411.38,
-        "oracle_price": 411.88,
-        "gap_pct": -0.121,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T23:45:00.000Z",
-        "token_price": 411.34,
-        "oracle_price": 411.87,
-        "gap_pct": -0.129,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T01:30:00.000Z",
-        "token_price": 411.41,
-        "oracle_price": 411.88,
-        "gap_pct": -0.114,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T03:15:00.000Z",
-        "token_price": 411.42,
-        "oracle_price": 411.88,
-        "gap_pct": -0.112,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T05:00:00.000Z",
-        "token_price": 411.88,
-        "oracle_price": 411.98,
-        "gap_pct": -0.024,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T06:45:00.000Z",
-        "token_price": 412.18,
-        "oracle_price": 412.04,
-        "gap_pct": 0.034,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T08:30:00.000Z",
-        "token_price": 412.29,
-        "oracle_price": 412.06,
-        "gap_pct": 0.056,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T10:15:00.000Z",
-        "token_price": 412.59,
-        "oracle_price": 412.12,
-        "gap_pct": 0.114,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T12:00:00.000Z",
-        "token_price": 412.82,
-        "oracle_price": 412.16,
-        "gap_pct": 0.16,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T13:45:00.000Z",
-        "token_price": 412.93,
-        "oracle_price": 412.19,
-        "gap_pct": 0.18,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T15:30:00.000Z",
-        "token_price": 412.69,
-        "oracle_price": 412.14,
-        "gap_pct": 0.133,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T17:15:00.000Z",
-        "token_price": 412.45,
-        "oracle_price": 412.09,
-        "gap_pct": 0.087,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T19:00:00.000Z",
-        "token_price": 412.23,
-        "oracle_price": 412.05,
-        "gap_pct": 0.044,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T20:45:00.000Z",
-        "token_price": 411.79,
-        "oracle_price": 411.96,
-        "gap_pct": -0.041,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T22:30:00.000Z",
-        "token_price": 411.61,
-        "oracle_price": 411.92,
-        "gap_pct": -0.075,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T00:15:00.000Z",
-        "token_price": 411.33,
-        "oracle_price": 411.87,
-        "gap_pct": -0.131,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T02:00:00.000Z",
-        "token_price": 411.31,
-        "oracle_price": 411.86,
-        "gap_pct": -0.134,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T03:45:00.000Z",
-        "token_price": 411.19,
-        "oracle_price": 411.84,
-        "gap_pct": -0.158,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T05:30:00.000Z",
-        "token_price": 411.19,
-        "oracle_price": 411.84,
-        "gap_pct": -0.158,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T07:15:00.000Z",
-        "token_price": 411.66,
-        "oracle_price": 411.93,
-        "gap_pct": -0.066,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T09:00:00.000Z",
-        "token_price": 412.01,
-        "oracle_price": 412,
-        "gap_pct": 0.002,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T10:45:00.000Z",
-        "token_price": 412.06,
-        "oracle_price": 412.01,
-        "gap_pct": 0.012,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T12:30:00.000Z",
-        "token_price": 412.5,
-        "oracle_price": 412.1,
-        "gap_pct": 0.097,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T14:15:00.000Z",
-        "token_price": 412.69,
-        "oracle_price": 412.14,
-        "gap_pct": 0.133,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T16:00:00.000Z",
-        "token_price": 412.77,
-        "oracle_price": 412.15,
-        "gap_pct": 0.15,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T17:45:00.000Z",
-        "token_price": 412.76,
-        "oracle_price": 412.15,
-        "gap_pct": 0.148,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T19:30:00.000Z",
-        "token_price": 412.77,
-        "oracle_price": 412.15,
-        "gap_pct": 0.15,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T21:15:00.000Z",
-        "token_price": 412.48,
-        "oracle_price": 412.1,
-        "gap_pct": 0.092,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T23:00:00.000Z",
-        "token_price": 412.16,
-        "oracle_price": 412.03,
-        "gap_pct": 0.032,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T00:45:00.000Z",
-        "token_price": 411.8,
-        "oracle_price": 411.96,
-        "gap_pct": -0.039,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T02:30:00.000Z",
-        "token_price": 411.54,
-        "oracle_price": 411.91,
-        "gap_pct": -0.09,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T04:15:00.000Z",
-        "token_price": 411.3,
-        "oracle_price": 411.86,
-        "gap_pct": -0.136,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T06:00:00.000Z",
-        "token_price": 411.33,
-        "oracle_price": 411.87,
-        "gap_pct": -0.131,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T07:45:00.000Z",
-        "token_price": 411.11,
-        "oracle_price": 411.82,
-        "gap_pct": -0.172,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T09:30:00.000Z",
-        "token_price": 411.35,
-        "oracle_price": 411.87,
-        "gap_pct": -0.126,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T11:15:00.000Z",
-        "token_price": 411.72,
-        "oracle_price": 411.94,
-        "gap_pct": -0.053,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T13:00:00.000Z",
-        "token_price": 411.96,
-        "oracle_price": 411.99,
-        "gap_pct": -0.007,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T14:45:00.000Z",
-        "token_price": 412.12,
-        "oracle_price": 412.02,
-        "gap_pct": 0.024,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T16:30:00.000Z",
-        "token_price": 412.62,
-        "oracle_price": 412.12,
-        "gap_pct": 0.121,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T18:15:00.000Z",
-        "token_price": 412.61,
-        "oracle_price": 412.12,
-        "gap_pct": 0.119,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T20:00:00.000Z",
-        "token_price": 412.81,
-        "oracle_price": 412.16,
-        "gap_pct": 0.158,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T21:45:00.000Z",
-        "token_price": 412.8,
-        "oracle_price": 412.16,
-        "gap_pct": 0.155,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T23:30:00.000Z",
-        "token_price": 412.45,
-        "oracle_price": 412.09,
-        "gap_pct": 0.087,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-06T01:15:00.000Z",
-        "token_price": 412.19,
-        "oracle_price": 412.04,
-        "gap_pct": 0.036,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-06T03:00:00.000Z",
-        "token_price": 412.03,
-        "oracle_price": 412.01,
-        "gap_pct": 0.005,
+        "t": "2026-12-06T20:16:30.134+00:00",
+        "token_price": 414.29721824,
+        "oracle_price": 410.65,
+        "gap_pct": 0.8882,
         "verdict": "OK",
         "oracle_frozen": false
       }
     ],
     "QQQx": [
       {
-        "t": "2026-11-29T04:45:00.000Z",
-        "token_price": 519.29,
-        "oracle_price": 519.06,
-        "gap_pct": 0.044,
+        "t": "2026-12-04T20:56:25.843+00:00",
+        "token_price": 657.34354197,
+        "oracle_price": 657.07307306,
+        "gap_pct": 0.0412,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T06:30:00.000Z",
-        "token_price": 518.82,
-        "oracle_price": 518.96,
-        "gap_pct": -0.027,
+        "t": "2026-12-04T21:17:38.504+00:00",
+        "token_price": 657.86975458,
+        "oracle_price": 656.8322436,
+        "gap_pct": 0.158,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T08:15:00.000Z",
-        "token_price": 518.75,
-        "oracle_price": 518.95,
-        "gap_pct": -0.039,
+        "t": "2026-12-04T21:30:23.268+00:00",
+        "token_price": 657.06115942,
+        "oracle_price": 656.8322436,
+        "gap_pct": 0.0349,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T10:00:00.000Z",
-        "token_price": 518.51,
-        "oracle_price": 518.9,
-        "gap_pct": -0.075,
+        "t": "2026-12-04T21:47:11.336+00:00",
+        "token_price": 656.59533939,
+        "oracle_price": 656.90750281,
+        "gap_pct": -0.0475,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T11:45:00.000Z",
-        "token_price": 518.15,
-        "oracle_price": 518.83,
-        "gap_pct": -0.131,
+        "t": "2026-12-04T22:02:37.888+00:00",
+        "token_price": 657.54806543,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.0975,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T13:30:00.000Z",
-        "token_price": 518.21,
-        "oracle_price": 518.84,
-        "gap_pct": -0.121,
+        "t": "2026-12-04T22:17:28.168+00:00",
+        "token_price": 654.05157289,
+        "oracle_price": 656.90750281,
+        "gap_pct": -0.4348,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T15:15:00.000Z",
-        "token_price": 518.36,
-        "oracle_price": 518.87,
-        "gap_pct": -0.098,
+        "t": "2026-12-04T22:30:53.693+00:00",
+        "token_price": 657.14103055,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.0355,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T17:00:00.000Z",
-        "token_price": 518.48,
-        "oracle_price": 518.9,
-        "gap_pct": -0.081,
+        "t": "2026-12-04T22:45:17.901+00:00",
+        "token_price": 652.71671708,
+        "oracle_price": 656.90750281,
+        "gap_pct": -0.638,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T18:45:00.000Z",
-        "token_price": 518.78,
-        "oracle_price": 518.96,
-        "gap_pct": -0.035,
+        "t": "2026-12-04T23:01:22.729+00:00",
+        "token_price": 651.58923661,
+        "oracle_price": 656.90750281,
+        "gap_pct": -0.8096,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T20:30:00.000Z",
-        "token_price": 519.24,
-        "oracle_price": 519.05,
-        "gap_pct": 0.037,
+        "t": "2026-12-04T23:16:05.786+00:00",
+        "token_price": 651.89099678,
+        "oracle_price": 656.90750281,
+        "gap_pct": -0.7637,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-29T22:15:00.000Z",
-        "token_price": 519.39,
-        "oracle_price": 519.08,
-        "gap_pct": 0.06,
+        "t": "2026-12-04T23:32:31.758+00:00",
+        "token_price": 651.30633657,
+        "oracle_price": 656.90750281,
+        "gap_pct": -0.8527,
         "verdict": "OK",
         "oracle_frozen": false
       },
       {
-        "t": "2026-11-30T00:00:00.000Z",
-        "token_price": 519.54,
-        "oracle_price": 519.11,
-        "gap_pct": 0.083,
+        "t": "2026-12-04T23:45:12.389+00:00",
+        "token_price": 651.75897609,
+        "oracle_price": 656.90750281,
+        "gap_pct": -0.7838,
         "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T01:45:00.000Z",
-        "token_price": 519.86,
-        "oracle_price": 519.17,
-        "gap_pct": 0.133,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T03:30:00.000Z",
-        "token_price": 519.66,
-        "oracle_price": 519.13,
-        "gap_pct": 0.102,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T05:15:00.000Z",
-        "token_price": 519.77,
-        "oracle_price": 519.15,
-        "gap_pct": 0.119,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T07:00:00.000Z",
-        "token_price": 519.43,
-        "oracle_price": 519.09,
-        "gap_pct": 0.065,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T08:45:00.000Z",
-        "token_price": 519.01,
-        "oracle_price": 519,
-        "gap_pct": 0.002,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T10:30:00.000Z",
-        "token_price": 518.7,
-        "oracle_price": 518.94,
-        "gap_pct": -0.046,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T12:15:00.000Z",
-        "token_price": 518.54,
-        "oracle_price": 518.91,
-        "gap_pct": -0.071,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T14:00:00.000Z",
-        "token_price": 518.36,
-        "oracle_price": 518.87,
-        "gap_pct": -0.098,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T15:45:00.000Z",
-        "token_price": 518.25,
-        "oracle_price": 518.85,
-        "gap_pct": -0.116,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T17:30:00.000Z",
-        "token_price": 518.14,
-        "oracle_price": 518.83,
-        "gap_pct": -0.133,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T19:15:00.000Z",
-        "token_price": 518.35,
-        "oracle_price": 518.87,
-        "gap_pct": -0.1,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T21:00:00.000Z",
-        "token_price": 518.56,
-        "oracle_price": 518.91,
-        "gap_pct": -0.067,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-11-30T22:45:00.000Z",
-        "token_price": 518.93,
-        "oracle_price": 518.99,
-        "gap_pct": -0.012,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T00:30:00.000Z",
-        "token_price": 519.08,
-        "oracle_price": 519.02,
-        "gap_pct": 0.012,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T02:15:00.000Z",
-        "token_price": 519.59,
-        "oracle_price": 519.12,
-        "gap_pct": 0.091,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T04:00:00.000Z",
-        "token_price": 519.68,
-        "oracle_price": 519.14,
-        "gap_pct": 0.104,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T05:45:00.000Z",
-        "token_price": 519.84,
-        "oracle_price": 519.17,
-        "gap_pct": 0.129,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T07:30:00.000Z",
-        "token_price": 519.84,
-        "oracle_price": 519.17,
-        "gap_pct": 0.129,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T09:15:00.000Z",
-        "token_price": 519.57,
-        "oracle_price": 519.11,
-        "gap_pct": 0.089,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T11:00:00.000Z",
-        "token_price": 519.48,
-        "oracle_price": 519.1,
-        "gap_pct": 0.073,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T12:45:00.000Z",
-        "token_price": 518.97,
-        "oracle_price": 518.99,
-        "gap_pct": -0.004,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T14:30:00.000Z",
-        "token_price": 518.66,
-        "oracle_price": 518.93,
-        "gap_pct": -0.052,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T16:15:00.000Z",
-        "token_price": 518.58,
-        "oracle_price": 518.92,
-        "gap_pct": -0.066,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T18:00:00.000Z",
-        "token_price": 518.3,
-        "oracle_price": 518.86,
-        "gap_pct": -0.108,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T19:45:00.000Z",
-        "token_price": 518.27,
-        "oracle_price": 518.85,
-        "gap_pct": -0.112,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T21:30:00.000Z",
-        "token_price": 518.27,
-        "oracle_price": 518.85,
-        "gap_pct": -0.112,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-01T23:15:00.000Z",
-        "token_price": 518.53,
-        "oracle_price": 518.91,
-        "gap_pct": -0.073,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T01:00:00.000Z",
-        "token_price": 518.56,
-        "oracle_price": 518.91,
-        "gap_pct": -0.067,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T02:45:00.000Z",
-        "token_price": 519.03,
-        "oracle_price": 519.01,
-        "gap_pct": 0.004,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T04:30:00.000Z",
-        "token_price": 519.21,
-        "oracle_price": 519.04,
-        "gap_pct": 0.033,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T06:15:00.000Z",
-        "token_price": 519.45,
-        "oracle_price": 519.09,
-        "gap_pct": 0.069,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T08:00:00.000Z",
-        "token_price": 519.82,
-        "oracle_price": 519.16,
-        "gap_pct": 0.127,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T09:45:00.000Z",
-        "token_price": 519.94,
-        "oracle_price": 519.19,
-        "gap_pct": 0.144,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T11:30:00.000Z",
-        "token_price": 519.61,
-        "oracle_price": 519.12,
-        "gap_pct": 0.094,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T13:15:00.000Z",
-        "token_price": 519.61,
-        "oracle_price": 519.12,
-        "gap_pct": 0.094,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T15:00:00.000Z",
-        "token_price": 519.3,
-        "oracle_price": 519.06,
-        "gap_pct": 0.046,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T16:45:00.000Z",
-        "token_price": 518.97,
-        "oracle_price": 518.99,
-        "gap_pct": -0.004,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-02T18:30:00.000Z",
-        "token_price": 518.61,
-        "oracle_price": 518.92,
-        "gap_pct": -0.06,
+        "t": "2026-12-06T17:17:40.181+00:00",
+        "token_price": 663.89301684,
+        "oracle_price": 656.90750281,
+        "gap_pct": 1.0634,
         "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T20:15:00.000Z",
-        "token_price": 518.29,
-        "oracle_price": 518.86,
-        "gap_pct": -0.11,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T22:00:00.000Z",
-        "token_price": 518.19,
-        "oracle_price": 518.84,
-        "gap_pct": -0.125,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-02T23:45:00.000Z",
-        "token_price": 518.3,
-        "oracle_price": 518.86,
-        "gap_pct": -0.108,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T01:30:00.000Z",
-        "token_price": 518.39,
-        "oracle_price": 518.88,
-        "gap_pct": -0.094,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T03:15:00.000Z",
-        "token_price": 518.49,
-        "oracle_price": 518.9,
-        "gap_pct": -0.079,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T05:00:00.000Z",
-        "token_price": 518.81,
-        "oracle_price": 518.96,
-        "gap_pct": -0.029,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T06:45:00.000Z",
-        "token_price": 519.02,
-        "oracle_price": 519,
-        "gap_pct": 0.004,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T08:30:00.000Z",
-        "token_price": 519.36,
-        "oracle_price": 519.07,
-        "gap_pct": 0.056,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T10:15:00.000Z",
-        "token_price": 519.76,
-        "oracle_price": 519.15,
-        "gap_pct": 0.117,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T12:00:00.000Z",
-        "token_price": 519.66,
-        "oracle_price": 519.13,
-        "gap_pct": 0.102,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T13:45:00.000Z",
-        "token_price": 519.79,
-        "oracle_price": 519.16,
-        "gap_pct": 0.121,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T15:30:00.000Z",
-        "token_price": 519.55,
-        "oracle_price": 519.11,
-        "gap_pct": 0.085,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T17:15:00.000Z",
-        "token_price": 519.38,
-        "oracle_price": 519.08,
-        "gap_pct": 0.058,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T19:00:00.000Z",
-        "token_price": 519.33,
-        "oracle_price": 519.07,
-        "gap_pct": 0.05,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T20:45:00.000Z",
-        "token_price": 519.01,
-        "oracle_price": 519,
-        "gap_pct": 0.002,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-03T22:30:00.000Z",
-        "token_price": 518.42,
-        "oracle_price": 518.88,
-        "gap_pct": -0.089,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T00:15:00.000Z",
-        "token_price": 518.32,
-        "oracle_price": 518.86,
-        "gap_pct": -0.104,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T02:00:00.000Z",
-        "token_price": 518.18,
-        "oracle_price": 518.84,
-        "gap_pct": -0.127,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T03:45:00.000Z",
-        "token_price": 518.14,
-        "oracle_price": 518.83,
-        "gap_pct": -0.133,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T05:30:00.000Z",
-        "token_price": 518.3,
-        "oracle_price": 518.86,
-        "gap_pct": -0.108,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T07:15:00.000Z",
-        "token_price": 518.48,
-        "oracle_price": 518.9,
-        "gap_pct": -0.081,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T09:00:00.000Z",
-        "token_price": 518.86,
-        "oracle_price": 518.97,
-        "gap_pct": -0.021,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T10:45:00.000Z",
-        "token_price": 519.03,
-        "oracle_price": 519.01,
-        "gap_pct": 0.004,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T12:30:00.000Z",
-        "token_price": 519.41,
-        "oracle_price": 519.08,
-        "gap_pct": 0.064,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T14:15:00.000Z",
-        "token_price": 519.59,
-        "oracle_price": 519.12,
-        "gap_pct": 0.091,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T16:00:00.000Z",
-        "token_price": 519.91,
-        "oracle_price": 519.18,
-        "gap_pct": 0.141,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T17:45:00.000Z",
-        "token_price": 519.63,
-        "oracle_price": 519.13,
-        "gap_pct": 0.096,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T19:30:00.000Z",
-        "token_price": 519.58,
-        "oracle_price": 519.12,
-        "gap_pct": 0.089,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T21:15:00.000Z",
-        "token_price": 519.5,
-        "oracle_price": 519.1,
-        "gap_pct": 0.077,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-04T23:00:00.000Z",
-        "token_price": 518.95,
-        "oracle_price": 518.99,
-        "gap_pct": -0.008,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T00:45:00.000Z",
-        "token_price": 518.82,
-        "oracle_price": 518.96,
-        "gap_pct": -0.027,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T02:30:00.000Z",
-        "token_price": 518.39,
-        "oracle_price": 518.88,
-        "gap_pct": -0.094,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T04:15:00.000Z",
-        "token_price": 518.18,
-        "oracle_price": 518.84,
-        "gap_pct": -0.127,
-        "verdict": "OK",
-        "oracle_frozen": false
-      },
-      {
-        "t": "2026-12-05T06:00:00.000Z",
-        "token_price": 518.2,
-        "oracle_price": 518.84,
-        "gap_pct": -0.123,
-        "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T07:45:00.000Z",
-        "token_price": 518.33,
-        "oracle_price": 518.87,
-        "gap_pct": -0.104,
+        "t": "2026-12-06T17:32:37.813+00:00",
+        "token_price": 661.87571386,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.7563,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T09:30:00.000Z",
-        "token_price": 518.42,
-        "oracle_price": 518.88,
-        "gap_pct": -0.089,
+        "t": "2026-12-06T17:47:06.839+00:00",
+        "token_price": 662.14683998,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.7976,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T11:15:00.000Z",
-        "token_price": 518.54,
-        "oracle_price": 518.91,
-        "gap_pct": -0.071,
+        "t": "2026-12-06T18:01:50.937+00:00",
+        "token_price": 661.0154413,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.6253,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T13:00:00.000Z",
-        "token_price": 518.99,
-        "oracle_price": 519,
-        "gap_pct": -0.002,
+        "t": "2026-12-06T18:16:41.762+00:00",
+        "token_price": 659.89488262,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.4548,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T14:45:00.000Z",
-        "token_price": 519.31,
-        "oracle_price": 519.06,
-        "gap_pct": 0.048,
+        "t": "2026-12-06T18:32:41.571+00:00",
+        "token_price": 661.84196247,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.7512,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T16:30:00.000Z",
-        "token_price": 519.46,
-        "oracle_price": 519.09,
-        "gap_pct": 0.071,
+        "t": "2026-12-06T18:47:18.922+00:00",
+        "token_price": 662.4914197,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.85,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T18:15:00.000Z",
-        "token_price": 519.64,
-        "oracle_price": 519.13,
-        "gap_pct": 0.098,
+        "t": "2026-12-06T19:00:39.824+00:00",
+        "token_price": 662.4061904,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.8371,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T20:00:00.000Z",
-        "token_price": 519.68,
-        "oracle_price": 519.14,
-        "gap_pct": 0.104,
+        "t": "2026-12-06T19:15:37.394+00:00",
+        "token_price": 662.60770726,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.8677,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T21:45:00.000Z",
-        "token_price": 519.71,
-        "oracle_price": 519.14,
-        "gap_pct": 0.11,
+        "t": "2026-12-06T19:32:48.242+00:00",
+        "token_price": 660.07184607,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.4817,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-05T23:30:00.000Z",
-        "token_price": 519.69,
-        "oracle_price": 519.14,
-        "gap_pct": 0.106,
+        "t": "2026-12-06T19:47:22.239+00:00",
+        "token_price": 662.27776144,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.8175,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-06T01:15:00.000Z",
-        "token_price": 519.38,
-        "oracle_price": 519.08,
-        "gap_pct": 0.058,
+        "t": "2026-12-06T20:02:39.995+00:00",
+        "token_price": 660.06505809,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.4807,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       },
       {
-        "t": "2026-12-06T03:00:00.000Z",
-        "token_price": 519.11,
-        "oracle_price": 519.02,
-        "gap_pct": 0.017,
+        "t": "2026-12-06T20:16:30.078+00:00",
+        "token_price": 661.19996531,
+        "oracle_price": 656.90750281,
+        "gap_pct": 0.6534,
         "verdict": "OK",
-        "oracle_frozen": false
+        "oracle_frozen": true
       }
     ]
   },
   "episodes": [
     {
-      "symbol": "TSLAx",
-      "start": "2026-12-05T14:30:00Z",
-      "end": "2026-12-05T16:45:00Z",
-      "peak_gap": 3.37
+      "symbol": "NVDAx",
+      "start": "2026-12-04T23:01:22.801+00:00",
+      "end": "open",
+      "peak_gap": 5.3182
+    },
+    {
+      "symbol": "SPYx",
+      "start": "2026-12-04T23:16:05.969+00:00",
+      "end": "2026-12-05T21:32:24.638+00:00",
+      "peak_gap": 0.9345
+    },
+    {
+      "symbol": "SPYx",
+      "start": "2026-12-05T23:46:36.773+00:00",
+      "end": "open",
+      "peak_gap": 0.7325
+    },
+    {
+      "symbol": "QQQx",
+      "start": "2026-12-04T23:45:12.389+00:00",
+      "end": "open",
+      "peak_gap": 1.699
     }
-  ]
+  ],
+  "note": "Pyth is not used. Oracle coverage is provided by Kamino Scope (Chainlink Data Streams). Episodes are computed from the last 7 days of data."
 }
