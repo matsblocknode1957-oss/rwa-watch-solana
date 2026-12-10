@@ -7,6 +7,8 @@ import { fetchPythPrice } from './pyth.js';
 import { fetchScopePrice } from './kamino.js';
 import { isMarketOpen } from './market-hours.js';
 import { gapVerdict, checkFrozen } from './verdicts.js';
+import { findAlerts } from './alerts.js';
+import { sendAlert } from './telegram.js';
 
 const COINGECKO_API_KEY = process.env.COINGECKO_API_KEY;
 const SOLANA_RPC_URL    = process.env.SOLANA_RPC_URL;
@@ -64,7 +66,7 @@ async function fetchRecentRows(symbol) {
   const since = new Date(Date.now() - 4 * 24 * 60 * 60 * 1000).toISOString();
   const { data, error } = await supabase
     .from('rwa_snapshots')
-    .select('kamino_price, token_price, observed_at')
+    .select('kamino_price, token_price, observed_at, verdict, oracle_frozen, frozen_since, gap_vs_kamino_pct, market_open')
     .eq('symbol', symbol)
     .gte('observed_at', since)
     .order('observed_at', { ascending: false });
@@ -198,4 +200,19 @@ if (insertError) {
 }
 
 console.log(`Inserted ${dbRows.length} rows → rwa_snapshots`);
+
+// ── Alerts ────────────────────────────────────────────────────────────────────
+// history[i][0] is the row saved just before this run (desc order, pre-insert).
+try {
+  for (let i = 0; i < rows.length; i++) {
+    const prevRow  = history[i][0] ?? null;
+    const messages = findAlerts(prevRow, rows[i]);
+    for (const text of messages) {
+      await sendAlert(text);
+    }
+  }
+} catch (err) {
+  console.error(`alerts error: ${err.message}`);
+}
+
 process.exit(0);

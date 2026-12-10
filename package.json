@@ -7,7 +7,7 @@
   },
   "scripts": {
     "start": "node src/collect.js",
-    "test": "node --test tests/verdicts.test.js tests/api.test.js"
+    "test": "node --test tests/verdicts.test.js tests/api.test.js tests/alerts.test.js"
   },
   "dependencies": {
     "@kamino-finance/scope-sdk": "8.0.7",
