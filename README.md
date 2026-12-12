@@ -46,6 +46,7 @@ RWA Watch (built for the CMC hackathon) compares tokenised stocks to Chainlink o
 2. **Verdict:** gap thresholds of 1% / 2% when the market is open, 1.5% / 3% when closed → OK / CAUTION / DO_NOT_TRUST, plus the frozen-value flag.
 3. **Storage:** every reading saved in Supabase.
 4. **API + dashboard** (Netlify): `/api/check?asset=NVDA` returns the verdict as JSON; the dashboard shows cards, price and gap charts with closed-market shading, and the episodes table.
+5. **Live alerts** on Telegram (t.me/rwawatch_alerts, tagged [Solana]): posts when Kamino's oracle stays frozen longer than a normal overnight (18h+), when it moves again, and when a gap hits DO NOT TRUST.
 
 ## Example API response (real, 6 Dec 2026 20:46 UTC, trimmed)
 
